@@ -1,11 +1,3 @@
-
-
-species_filter: ["Porzana porzana"]  #["Porzana porzana", "Botaurus stellaris", "Strix aluco"] #"Corvus corone"
-
-#cluster_list: ["Mas de Melons", "Delta del Ebre", "Cap Lardier", "Vieux Salins", "Onlanden","Amsterdamse Waterleidingduinen","Lista", "Pasvik" ]
-
-
-
 sites_dict: 
   "Mas de Melons": ['Vall de la cisterna', 'La estrella', 'Roquisa'] #ES Scrubland
   "Delta del Ebre": ['Canal Vell', 'Buda', 'La tancada'] #ES Wetland
@@ -59,9 +51,10 @@ preprocessed_database_richness_path: "tabmon_data/preprocessed_predictions_richn
 full_database_path: "tabmon_data/merged_predictions"
 preprocessed_database_phenology_path: "tabmon_data/preprocessed_predictions_phenology.parquet"
 
+species_filter: ["Porzana porzana"]  
 
 species_list:  ["Phylloscopus collybita", "Phylloscopus trochilus", "Turdus merula", "Erithacus rubecula", "Troglodytes troglodytes", "Emberiza schoeniclus", "Fringilla coelebs", "Regulus regulus" , "Prunella modularis" , "Motacilla alba"]
 
 
-SSCT_path: "/home/corentin/Documents/tabmon/tabmon_data/SSCT_tabmon.csv"
+SSCT_path: "tabmon_data/SSCT_tabmon.csv"
 
