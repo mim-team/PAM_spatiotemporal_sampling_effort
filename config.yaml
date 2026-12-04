@@ -1,0 +1,67 @@
+
+
+species_filter: ["Porzana porzana"]  #["Porzana porzana", "Botaurus stellaris", "Strix aluco"] #"Corvus corone"
+
+#cluster_list: ["Mas de Melons", "Delta del Ebre", "Cap Lardier", "Vieux Salins", "Onlanden","Amsterdamse Waterleidingduinen","Lista", "Pasvik" ]
+
+
+
+sites_dict: 
+  "Mas de Melons": ['Vall de la cisterna', 'La estrella', 'Roquisa'] #ES Scrubland
+  "Delta del Ebre": ['Canal Vell', 'Buda', 'La tancada'] #ES Wetland
+  "Osona": ['Colomer', 'Collell','Can Talaia'] #ES Farmland
+  "Cap Lardier": [ 'Prairies', 'Octopus', 'Gache'] #FR Forest
+  "Vieux Salins": ['Vieux Salins Center', 'Vieux Salins East', 'Vieux Salins West'] #FR Wetland
+  "Loenderveen" : ['Waterleidingplas D3', 'Waterleidingplas D2', 'Waterleidingplas D1'] #NL Wetland
+  "Amsterdamse Waterleidingduinen": ['van Limburg Stirumvallei X14', 'Zeeveld Nord X1', 'Zeeveld Zuid X5'] #NL Scrubland
+  "Hoge Veluwe" : ['Noordoostelijk van Schaarsbergen X2', 'Noordoostelijk van Schaarsbergen X3', 'Noordoostelijk van Schaarsbergen X1'] #NL Forest
+  "Varanger": [Jakobselv river, 'Jakobselv skispor', 'Varangerbotn naturreservat'] #NO Scrubland
+  "Pasvik": ["Skoytnes", "Gjokbukta", "Tjaerebukta"] #NO Forest
+
+
+country_dict: 
+  "Mas de Melons": "ES"
+  "Delta del Ebre": "ES" 
+  "Osona": "ES"
+  "Cap Lardier": "FR"
+  "Vieux Salins": "FR"
+  "Loenderveen" : "NL"
+  "Amsterdamse Waterleidingduinen": "NL"
+  "Hoge Veluwe" : "NL"
+  "Varanger": "NO"
+  "Pasvik": "NO"
+
+
+index_light_path:  "tabmon_data/index_light.parquet"
+site_info_path: "tabmon_data/site_info.csv"
+
+
+temporal_resolution_list:  [1,2,3,5,10,15,30,60]
+temporal_resolution_labels: ["1","1/2","1/3","1/5","1/10","1/15","1/30","1/60"]
+
+spatial_resolution_list: [1, 1.5 , 3]
+spatial_resolution_labels: ["3/3","2/3","1/3"]
+
+num_recorders_list : [3,2,1]
+num_recorders_labels: ["3 recorders", "2 recorders", "1 recorder"]
+
+date_start: "2025-04-01"
+date_end: "2026-03-31"
+
+proba_threshold_list: [0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+proba_threshold: 0.9 
+
+
+database_path: "tabmon_data/merged_predictions_light"
+preprocessed_database_richness_path: "tabmon_data/preprocessed_predictions_richness.parquet"
+
+
+full_database_path: "tabmon_data/merged_predictions"
+preprocessed_database_phenology_path: "tabmon_data/preprocessed_predictions_phenology.parquet"
+
+
+species_list:  ["Phylloscopus collybita", "Phylloscopus trochilus", "Turdus merula", "Erithacus rubecula", "Troglodytes troglodytes", "Emberiza schoeniclus", "Fringilla coelebs", "Regulus regulus" , "Prunella modularis" , "Motacilla alba"]
+
+
+SSCT_path: "/home/corentin/Documents/tabmon/tabmon_data/SSCT_tabmon.csv"
+
