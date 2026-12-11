@@ -10,47 +10,38 @@ re-check SCCT calculation (low condidence annotations and data transformation)
 
 This work is part of the [TABMON](https://tabmon-eu.nina.no/) project.
 
-
 The data can be download on [ZENODO](https://zenodo.org/records/21103360). 
 
 
-Please  [tabmon_detections.zip][https://zenodo.org/records/21103360/files/tabmon_detections.zip?download=1] and place it the "tabmon_data" folder.
-
-+ site_info
-+ index
 
 ### Getting Started
 
 Create virtual environment and specify python version 3.13.2: `conda create --name revcor python=3.13.2`.\
 Install dependencies: `pip install -r requirements.txt`
 
-### Run reverse correlation on the WABAD dataset
+### Data pre-processing 
 
-Set parameters for reverse correlation in `config.yaml` : number of samples and number of iterations.\
-Then, run :
-```
-python run_reverse_correlation.py
-```
+From the zenodo repository, download and unzip:
++[Deployment_metadate][https://zenodo.org/records/21103360/files/Deployment_metadata.ZIP?download=1]  in the main folder?
 
-### Analyze reverse correlation results
++[tabmon_detections][https://zenodo.org/records/21103360/files/tabmon_detections.zip?download=1]  in the "tabmon_data" folder.
 
-Vizualize results on the Jupyter Notebook: 
-```
-analyze_reverse_correlation.ipynb
-```
++[files_index][https://zenodo.org/records/21103360/files/files_index.parquet?download=1]  in the "tabmon_data" folder.
 
-### Run evaluation of diverse sampling strategies on the WABAD dataset
-
-Set parameters for reverse correlation in `config.yaml`: choice of sampling parameters (acoustic indices, birdNET confidence or uncertainty) and the number of iteration per condition.\
-\
-Then, run :
+To filter and preprocess the data, run :
 ```
-python run_sampling_evaluation.py
+python prepare_dataset_richness.py
+```
+and
+
+```
+python prepare_dataset_phenology.py
 ```
 
-### Analyze sampling strategies evaluation
+### Species richness analysis :
 
-Vizualize results on the Jupyter Notebook: 
+Visualize analysis and figures on the Jupyter Notebook: 
+
 ```
-analyze_sampling_evaluation.ipynb
+rihness_yearly.ipynb
 ```
