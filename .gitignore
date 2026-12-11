@@ -1,0 +1,11 @@
+*.svg
+*.pdf
+*.wav
+*.mp3
+*.png
+*.parquet
+
+
+tabmon_data/*
+Deployment_metadata/*
+
