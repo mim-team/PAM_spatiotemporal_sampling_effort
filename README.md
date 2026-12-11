@@ -22,11 +22,11 @@ Install dependencies: `pip install -r requirements.txt`
 ### Data pre-processing 
 
 From the zenodo repository, download and unzip:
-+ [Deployment_metadata](https://zenodo.org/records/21103360/files/Deployment_metadata.ZIP?download=1)  in the main folder?
++ [Deployment_metadata.zip](https://zenodo.org/records/21103360/files/Deployment_metadata.ZIP?download=1)  in the main folder
 
-+ [tabmon_detections](https://zenodo.org/records/21103360/files/tabmon_detections.zip?download=1)  in the "tabmon_data" folder.
++ [tabmon_detections.zip](https://zenodo.org/records/21103360/files/tabmon_detections.zip?download=1)  in the "tabmon_data" folder.
 
-+ [files_index](https://zenodo.org/records/21103360/files/files_index.parquet?download=1)  in the "tabmon_data" folder.
++ [files_index.parquet](https://zenodo.org/records/21103360/files/files_index.parquet?download=1)  in the "tabmon_data" folder.
 
 To filter and preprocess the data, run :
 ```
