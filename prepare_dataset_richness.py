@@ -1,3 +1,14 @@
+#!/usr/bin/env python3
+"""
+Filter the tabmon prediction dataset from the Zenodo repository for the analaysis on species richness.
+Select all species from the selected sites, detections with confidence >0.2 (See "Universal calibration")
+
+
+Usage:
+    python prepare_predictions.py
+
+"""
+
 import pandas as pd
 import os
 from utils import load_predictions_by_country
@@ -10,7 +21,6 @@ def main() :
     with open('config.yaml', 'r') as file: # load yaml config
         CONFIG = yaml.safe_load(file)
 
-
     sites_dict = CONFIG["sites_dict"]
     site_list = [site for sublist in sites_dict.values() for site in sublist]
 
@@ -18,10 +28,11 @@ def main() :
 
     site_info = pd.read_csv(CONFIG['site_info_path']) 
 
-    predictions_df = load_predictions_by_country(site_list, site_info, CONFIG["database_path"], date_limits, species_filter=CONFIG["species_filter"],  confidence_threshold=0.2) 
+    predictions_df = load_predictions_by_country(site_list, site_info, CONFIG["tabmon_database_path"], date_limits, species_filter=CONFIG["species_filter"],  confidence_threshold=0.2) 
+
+    predictions_df = predictions_df.drop(columns=["filename"])
 
     predictions_df.to_parquet(CONFIG["preprocessed_database_richness_path"], index=False)
-
 
 
 if __name__ == "__main__":

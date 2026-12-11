@@ -24,8 +24,8 @@ country_dict:
   "Pasvik": "NO"
 
 
-index_light_path:  "tabmon_data/index_light.parquet"
-site_info_path: "tabmon_data/site_info.csv"
+index_light_path:  "tabmon_data/files_index.parquet"
+site_info_path: "Deployment_metadata/site_info_public.csv"
 
 
 temporal_resolution_list:  [1,2,3,5,10,15,30,60]
@@ -43,18 +43,20 @@ date_end: "2026-03-31"
 proba_threshold_list: [0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
 proba_threshold: 0.9 
 
-
-database_path: "tabmon_data/merged_predictions_light"
+tabmon_database_path: "tabmon_data/tabmon_detections_zenodo"
 preprocessed_database_richness_path: "tabmon_data/preprocessed_predictions_richness.parquet"
-
-
-full_database_path: "tabmon_data/merged_predictions"
 preprocessed_database_phenology_path: "tabmon_data/preprocessed_predictions_phenology.parquet"
 
+
 species_filter: ["Porzana porzana"]  
+universal_calibration_path: "model_calibration/universal_calibration_model.pkl"
+
 
 species_list:  ["Phylloscopus collybita", "Phylloscopus trochilus", "Turdus merula", "Erithacus rubecula", "Troglodytes troglodytes", "Emberiza schoeniclus", "Fringilla coelebs", "Regulus regulus" , "Prunella modularis" , "Motacilla alba"]
 
 
-SSCT_path: "tabmon_data/SSCT_tabmon.csv"
+species_validated_data_path: "model_calibration/species_specific_validated_data"
+user_confidences: ["Moderate", "High"]
+interval_list: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]
+species_site_calibration_path: "model_calibration/species_site_confidence_thresholds.csv"
 

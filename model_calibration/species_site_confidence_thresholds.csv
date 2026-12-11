@@ -1,0 +1,1669 @@
+scientific name,Level,target_probability,SSCT
+Phylloscopus collybita,Global,0.4,0.034
+Phylloscopus collybita,Global,0.5,0.045
+Phylloscopus collybita,Global,0.6,0.061
+Phylloscopus collybita,Global,0.7,0.084
+Phylloscopus collybita,Global,0.8,0.124
+Phylloscopus collybita,Global,0.9,0.224
+Phylloscopus collybita,Mas de Melons,0.4,0.057
+Phylloscopus collybita,Mas de Melons,0.5,0.074
+Phylloscopus collybita,Mas de Melons,0.6,0.098
+Phylloscopus collybita,Mas de Melons,0.7,0.132
+Phylloscopus collybita,Mas de Melons,0.8,0.189
+Phylloscopus collybita,Mas de Melons,0.9,0.327
+Phylloscopus collybita,Delta del Ebre,0.4,0.025
+Phylloscopus collybita,Delta del Ebre,0.5,0.034
+Phylloscopus collybita,Delta del Ebre,0.6,0.048
+Phylloscopus collybita,Delta del Ebre,0.7,0.068
+Phylloscopus collybita,Delta del Ebre,0.8,0.107
+Phylloscopus collybita,Delta del Ebre,0.9,0.20800000000000002
+Phylloscopus collybita,Osona,0.4,0.036000000000000004
+Phylloscopus collybita,Osona,0.5,0.049
+Phylloscopus collybita,Osona,0.6,0.068
+Phylloscopus collybita,Osona,0.7,0.096
+Phylloscopus collybita,Osona,0.8,0.146
+Phylloscopus collybita,Osona,0.9,0.277
+Phylloscopus collybita,Cap Lardier,0.4,0.028
+Phylloscopus collybita,Cap Lardier,0.5,0.038
+Phylloscopus collybita,Cap Lardier,0.6,0.051000000000000004
+Phylloscopus collybita,Cap Lardier,0.7,0.07100000000000001
+Phylloscopus collybita,Cap Lardier,0.8,0.107
+Phylloscopus collybita,Cap Lardier,0.9,0.196
+Phylloscopus collybita,Vieux Salins,0.4,0.033
+Phylloscopus collybita,Vieux Salins,0.5,0.041
+Phylloscopus collybita,Vieux Salins,0.6,0.05
+Phylloscopus collybita,Vieux Salins,0.7,0.064
+Phylloscopus collybita,Vieux Salins,0.8,0.08600000000000001
+Phylloscopus collybita,Vieux Salins,0.9,0.134
+Phylloscopus collybita,Loenderveen,0.4,0.015
+Phylloscopus collybita,Loenderveen,0.5,0.022
+Phylloscopus collybita,Loenderveen,0.6,0.03
+Phylloscopus collybita,Loenderveen,0.7,0.044
+Phylloscopus collybita,Loenderveen,0.8,0.07
+Phylloscopus collybita,Loenderveen,0.9,0.14100000000000001
+Phylloscopus collybita,Amsterdamse Waterleidingduinen,0.4,0.066
+Phylloscopus collybita,Amsterdamse Waterleidingduinen,0.5,0.083
+Phylloscopus collybita,Amsterdamse Waterleidingduinen,0.6,0.105
+Phylloscopus collybita,Amsterdamse Waterleidingduinen,0.7,0.135
+Phylloscopus collybita,Amsterdamse Waterleidingduinen,0.8,0.184
+Phylloscopus collybita,Amsterdamse Waterleidingduinen,0.9,0.293
+Phylloscopus collybita,Hoge Veluwe,0.4,0.031
+Phylloscopus collybita,Hoge Veluwe,0.5,0.037
+Phylloscopus collybita,Hoge Veluwe,0.6,0.043000000000000003
+Phylloscopus collybita,Hoge Veluwe,0.7,0.052000000000000005
+Phylloscopus collybita,Hoge Veluwe,0.8,0.064
+Phylloscopus collybita,Hoge Veluwe,0.9,0.089
+Phylloscopus collybita,Varanger,0.4,0.078
+Phylloscopus collybita,Varanger,0.5,0.097
+Phylloscopus collybita,Varanger,0.6,0.122
+Phylloscopus collybita,Varanger,0.7,0.156
+Phylloscopus collybita,Varanger,0.8,0.21
+Phylloscopus collybita,Varanger,0.9,0.33
+Phylloscopus collybita,Vall de la cisterna,0.4,0.097
+Phylloscopus collybita,Vall de la cisterna,0.5,0.132
+Phylloscopus collybita,Vall de la cisterna,0.6,0.179
+Phylloscopus collybita,Vall de la cisterna,0.7,0.25
+Phylloscopus collybita,Vall de la cisterna,0.8,0.376
+Phylloscopus collybita,Vall de la cisterna,0.9,0.6960000000000001
+Phylloscopus collybita,La estrella,0.4,0.061
+Phylloscopus collybita,La estrella,0.5,0.079
+Phylloscopus collybita,La estrella,0.6,0.10200000000000001
+Phylloscopus collybita,La estrella,0.7,0.134
+Phylloscopus collybita,La estrella,0.8,0.188
+Phylloscopus collybita,La estrella,0.9,0.311
+Phylloscopus collybita,Roquisa,0.4,0.045
+Phylloscopus collybita,Roquisa,0.5,0.055
+Phylloscopus collybita,Roquisa,0.6,0.067
+Phylloscopus collybita,Roquisa,0.7,0.084
+Phylloscopus collybita,Roquisa,0.8,0.109
+Phylloscopus collybita,Roquisa,0.9,0.163
+Phylloscopus collybita,Canal Vell,0.4,0.009000000000000001
+Phylloscopus collybita,Canal Vell,0.5,0.012
+Phylloscopus collybita,Canal Vell,0.6,0.015
+Phylloscopus collybita,Canal Vell,0.7,0.019
+Phylloscopus collybita,Canal Vell,0.8,0.026000000000000002
+Phylloscopus collybita,Canal Vell,0.9,0.042
+Phylloscopus collybita,Buda,0.4,0.042
+Phylloscopus collybita,Buda,0.5,0.053
+Phylloscopus collybita,Buda,0.6,0.066
+Phylloscopus collybita,Buda,0.7,0.08600000000000001
+Phylloscopus collybita,Buda,0.8,0.11800000000000001
+Phylloscopus collybita,Buda,0.9,0.189
+Phylloscopus collybita,La tancada,0.4,0.11800000000000001
+Phylloscopus collybita,La tancada,0.5,0.151
+Phylloscopus collybita,La tancada,0.6,0.194
+Phylloscopus collybita,La tancada,0.7,0.254
+Phylloscopus collybita,La tancada,0.8,0.353
+Phylloscopus collybita,La tancada,0.9,0.579
+Phylloscopus collybita,Colomer,0.4,0.045
+Phylloscopus collybita,Colomer,0.5,0.058
+Phylloscopus collybita,Colomer,0.6,0.074
+Phylloscopus collybita,Colomer,0.7,0.098
+Phylloscopus collybita,Colomer,0.8,0.137
+Phylloscopus collybita,Colomer,0.9,0.228
+Phylloscopus collybita,Collell,0.4,0.052000000000000005
+Phylloscopus collybita,Collell,0.5,0.07100000000000001
+Phylloscopus collybita,Collell,0.6,0.097
+Phylloscopus collybita,Collell,0.7,0.136
+Phylloscopus collybita,Collell,0.8,0.20600000000000002
+Phylloscopus collybita,Collell,0.9,0.385
+Phylloscopus collybita,Can Talaia,0.4,0.013000000000000001
+Phylloscopus collybita,Can Talaia,0.5,0.02
+Phylloscopus collybita,Can Talaia,0.6,0.031
+Phylloscopus collybita,Can Talaia,0.7,0.049
+Phylloscopus collybita,Can Talaia,0.8,0.08600000000000001
+Phylloscopus collybita,Can Talaia,0.9,0.203
+Phylloscopus collybita,Prairies,0.4,0.011
+Phylloscopus collybita,Prairies,0.5,0.015
+Phylloscopus collybita,Prairies,0.6,0.022
+Phylloscopus collybita,Prairies,0.7,0.031
+Phylloscopus collybita,Prairies,0.8,0.05
+Phylloscopus collybita,Prairies,0.9,0.1
+Phylloscopus collybita,Octopus,0.4,0.06
+Phylloscopus collybita,Octopus,0.5,0.076
+Phylloscopus collybita,Octopus,0.6,0.098
+Phylloscopus collybita,Octopus,0.7,0.128
+Phylloscopus collybita,Octopus,0.8,0.177
+Phylloscopus collybita,Octopus,0.9,0.291
+Phylloscopus collybita,Gache,0.4,0.028
+Phylloscopus collybita,Gache,0.5,0.037
+Phylloscopus collybita,Gache,0.6,0.051000000000000004
+Phylloscopus collybita,Gache,0.7,0.07100000000000001
+Phylloscopus collybita,Gache,0.8,0.107
+Phylloscopus collybita,Gache,0.9,0.197
+Phylloscopus collybita,Vieux Salins Center,0.4,0.042
+Phylloscopus collybita,Vieux Salins Center,0.5,0.042
+Phylloscopus collybita,Vieux Salins Center,0.6,0.042
+Phylloscopus collybita,Vieux Salins Center,0.7,0.042
+Phylloscopus collybita,Vieux Salins Center,0.8,0.042
+Phylloscopus collybita,Vieux Salins Center,0.9,0.043000000000000003
+Phylloscopus collybita,Vieux Salins East,0.4,0.035
+Phylloscopus collybita,Vieux Salins East,0.5,0.045
+Phylloscopus collybita,Vieux Salins East,0.6,0.059000000000000004
+Phylloscopus collybita,Vieux Salins East,0.7,0.079
+Phylloscopus collybita,Vieux Salins East,0.8,0.113
+Phylloscopus collybita,Vieux Salins East,0.9,0.193
+Phylloscopus collybita,Vieux Salins West,0.4,0.023
+Phylloscopus collybita,Vieux Salins West,0.5,0.029
+Phylloscopus collybita,Vieux Salins West,0.6,0.037
+Phylloscopus collybita,Vieux Salins West,0.7,0.048
+Phylloscopus collybita,Vieux Salins West,0.8,0.066
+Phylloscopus collybita,Vieux Salins West,0.9,0.107
+Phylloscopus collybita,Waterleidingplas D3,0.4,0.058
+Phylloscopus collybita,Waterleidingplas D3,0.5,0.07
+Phylloscopus collybita,Waterleidingplas D3,0.6,0.083
+Phylloscopus collybita,Waterleidingplas D3,0.7,0.10200000000000001
+Phylloscopus collybita,Waterleidingplas D3,0.8,0.129
+Phylloscopus collybita,Waterleidingplas D3,0.9,0.186
+Phylloscopus collybita,Waterleidingplas D2,0.4,0.045
+Phylloscopus collybita,Waterleidingplas D2,0.5,0.06
+Phylloscopus collybita,Waterleidingplas D2,0.6,0.081
+Phylloscopus collybita,Waterleidingplas D2,0.7,0.111
+Phylloscopus collybita,Waterleidingplas D2,0.8,0.164
+Phylloscopus collybita,Waterleidingplas D2,0.9,0.295
+Phylloscopus collybita,Waterleidingplas D1,0.4,0.01
+Phylloscopus collybita,Waterleidingplas D1,0.5,0.013000000000000001
+Phylloscopus collybita,Waterleidingplas D1,0.6,0.018000000000000002
+Phylloscopus collybita,Waterleidingplas D1,0.7,0.025
+Phylloscopus collybita,Waterleidingplas D1,0.8,0.037
+Phylloscopus collybita,Waterleidingplas D1,0.9,0.07
+Phylloscopus collybita,van Limburg Stirumvallei X14,0.4,0.131
+Phylloscopus collybita,van Limburg Stirumvallei X14,0.5,0.16
+Phylloscopus collybita,van Limburg Stirumvallei X14,0.6,0.197
+Phylloscopus collybita,van Limburg Stirumvallei X14,0.7,0.247
+Phylloscopus collybita,van Limburg Stirumvallei X14,0.8,0.325
+Phylloscopus collybita,van Limburg Stirumvallei X14,0.9,0.491
+Phylloscopus collybita,Zeeveld Nord X1,0.4,0.044
+Phylloscopus collybita,Zeeveld Nord X1,0.5,0.056
+Phylloscopus collybita,Zeeveld Nord X1,0.6,0.073
+Phylloscopus collybita,Zeeveld Nord X1,0.7,0.097
+Phylloscopus collybita,Zeeveld Nord X1,0.8,0.137
+Phylloscopus collybita,Zeeveld Nord X1,0.9,0.231
+Phylloscopus collybita,Zeeveld Zuid X5,0.4,0.08600000000000001
+Phylloscopus collybita,Zeeveld Zuid X5,0.5,0.10200000000000001
+Phylloscopus collybita,Zeeveld Zuid X5,0.6,0.12
+Phylloscopus collybita,Zeeveld Zuid X5,0.7,0.14400000000000002
+Phylloscopus collybita,Zeeveld Zuid X5,0.8,0.179
+Phylloscopus collybita,Zeeveld Zuid X5,0.9,0.249
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X2,0.4,0.025
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X2,0.5,0.031
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X2,0.6,0.039
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X2,0.7,0.05
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X2,0.8,0.067
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X2,0.9,0.106
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X3,0.4,0.049
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X3,0.5,0.052000000000000005
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X3,0.6,0.054
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X3,0.7,0.057
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X3,0.8,0.061
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X3,0.9,0.067
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X1,0.4,0.028
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X1,0.5,0.033
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X1,0.6,0.039
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X1,0.7,0.047
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X1,0.8,0.059000000000000004
+Phylloscopus collybita,Noordoostelijk van Schaarsbergen X1,0.9,0.082
+Phylloscopus collybita,Jakobselv river,0.4,0.047
+Phylloscopus collybita,Jakobselv river,0.5,0.056
+Phylloscopus collybita,Jakobselv river,0.6,0.066
+Phylloscopus collybita,Jakobselv river,0.7,0.08
+Phylloscopus collybita,Jakobselv river,0.8,0.1
+Phylloscopus collybita,Jakobselv river,0.9,0.14
+Phylloscopus collybita,Jakobselv skispor,0.4,0.155
+Phylloscopus collybita,Jakobselv skispor,0.5,0.185
+Phylloscopus collybita,Jakobselv skispor,0.6,0.222
+Phylloscopus collybita,Jakobselv skispor,0.7,0.269
+Phylloscopus collybita,Jakobselv skispor,0.8,0.341
+Phylloscopus collybita,Jakobselv skispor,0.9,0.488
+Phylloscopus trochilus,Global,0.4,0.026000000000000002
+Phylloscopus trochilus,Global,0.5,0.035
+Phylloscopus trochilus,Global,0.6,0.048
+Phylloscopus trochilus,Global,0.7,0.068
+Phylloscopus trochilus,Global,0.8,0.10300000000000001
+Phylloscopus trochilus,Global,0.9,0.194
+Phylloscopus trochilus,Delta del Ebre,0.4,0.161
+Phylloscopus trochilus,Delta del Ebre,0.5,0.184
+Phylloscopus trochilus,Delta del Ebre,0.6,0.21
+Phylloscopus trochilus,Delta del Ebre,0.7,0.243
+Phylloscopus trochilus,Delta del Ebre,0.8,0.291
+Phylloscopus trochilus,Delta del Ebre,0.9,0.38
+Phylloscopus trochilus,Osona,0.4,0.061
+Phylloscopus trochilus,Osona,0.5,0.073
+Phylloscopus trochilus,Osona,0.6,0.088
+Phylloscopus trochilus,Osona,0.7,0.109
+Phylloscopus trochilus,Osona,0.8,0.139
+Phylloscopus trochilus,Osona,0.9,0.203
+Phylloscopus trochilus,Vieux Salins,0.4,0.368
+Phylloscopus trochilus,Vieux Salins,0.5,0.40700000000000003
+Phylloscopus trochilus,Vieux Salins,0.6,0.449
+Phylloscopus trochilus,Vieux Salins,0.7,0.501
+Phylloscopus trochilus,Vieux Salins,0.8,0.5720000000000001
+Phylloscopus trochilus,Vieux Salins,0.9,0.6980000000000001
+Phylloscopus trochilus,Loenderveen,0.4,0.059000000000000004
+Phylloscopus trochilus,Loenderveen,0.5,0.07100000000000001
+Phylloscopus trochilus,Loenderveen,0.6,0.085
+Phylloscopus trochilus,Loenderveen,0.7,0.10300000000000001
+Phylloscopus trochilus,Loenderveen,0.8,0.13
+Phylloscopus trochilus,Loenderveen,0.9,0.186
+Phylloscopus trochilus,Amsterdamse Waterleidingduinen,0.4,0.033
+Phylloscopus trochilus,Amsterdamse Waterleidingduinen,0.5,0.041
+Phylloscopus trochilus,Amsterdamse Waterleidingduinen,0.6,0.052000000000000005
+Phylloscopus trochilus,Amsterdamse Waterleidingduinen,0.7,0.066
+Phylloscopus trochilus,Amsterdamse Waterleidingduinen,0.8,0.089
+Phylloscopus trochilus,Amsterdamse Waterleidingduinen,0.9,0.14
+Phylloscopus trochilus,Hoge Veluwe,0.4,0.013000000000000001
+Phylloscopus trochilus,Hoge Veluwe,0.5,0.017
+Phylloscopus trochilus,Hoge Veluwe,0.6,0.022
+Phylloscopus trochilus,Hoge Veluwe,0.7,0.03
+Phylloscopus trochilus,Hoge Veluwe,0.8,0.044
+Phylloscopus trochilus,Hoge Veluwe,0.9,0.076
+Phylloscopus trochilus,Varanger,0.4,0.005
+Phylloscopus trochilus,Varanger,0.5,0.007
+Phylloscopus trochilus,Varanger,0.6,0.01
+Phylloscopus trochilus,Varanger,0.7,0.014
+Phylloscopus trochilus,Varanger,0.8,0.024
+Phylloscopus trochilus,Varanger,0.9,0.051000000000000004
+Phylloscopus trochilus,Pasvik,0.4,0.011
+Phylloscopus trochilus,Pasvik,0.5,0.014
+Phylloscopus trochilus,Pasvik,0.6,0.017
+Phylloscopus trochilus,Pasvik,0.7,0.021
+Phylloscopus trochilus,Pasvik,0.8,0.028
+Phylloscopus trochilus,Pasvik,0.9,0.043000000000000003
+Phylloscopus trochilus,Buda,0.4,0.161
+Phylloscopus trochilus,Buda,0.5,0.184
+Phylloscopus trochilus,Buda,0.6,0.21
+Phylloscopus trochilus,Buda,0.7,0.243
+Phylloscopus trochilus,Buda,0.8,0.291
+Phylloscopus trochilus,Buda,0.9,0.38
+Phylloscopus trochilus,Colomer,0.4,0.061
+Phylloscopus trochilus,Colomer,0.5,0.073
+Phylloscopus trochilus,Colomer,0.6,0.088
+Phylloscopus trochilus,Colomer,0.7,0.109
+Phylloscopus trochilus,Colomer,0.8,0.139
+Phylloscopus trochilus,Colomer,0.9,0.203
+Phylloscopus trochilus,Vieux Salins Center,0.4,0.368
+Phylloscopus trochilus,Vieux Salins Center,0.5,0.40700000000000003
+Phylloscopus trochilus,Vieux Salins Center,0.6,0.449
+Phylloscopus trochilus,Vieux Salins Center,0.7,0.501
+Phylloscopus trochilus,Vieux Salins Center,0.8,0.5720000000000001
+Phylloscopus trochilus,Vieux Salins Center,0.9,0.6980000000000001
+Phylloscopus trochilus,Waterleidingplas D3,0.4,0.032
+Phylloscopus trochilus,Waterleidingplas D3,0.5,0.035
+Phylloscopus trochilus,Waterleidingplas D3,0.6,0.038
+Phylloscopus trochilus,Waterleidingplas D3,0.7,0.042
+Phylloscopus trochilus,Waterleidingplas D3,0.8,0.047
+Phylloscopus trochilus,Waterleidingplas D3,0.9,0.056
+Phylloscopus trochilus,Waterleidingplas D2,0.4,0.131
+Phylloscopus trochilus,Waterleidingplas D2,0.5,0.147
+Phylloscopus trochilus,Waterleidingplas D2,0.6,0.164
+Phylloscopus trochilus,Waterleidingplas D2,0.7,0.186
+Phylloscopus trochilus,Waterleidingplas D2,0.8,0.216
+Phylloscopus trochilus,Waterleidingplas D2,0.9,0.272
+Phylloscopus trochilus,van Limburg Stirumvallei X14,0.4,0.081
+Phylloscopus trochilus,van Limburg Stirumvallei X14,0.5,0.09
+Phylloscopus trochilus,van Limburg Stirumvallei X14,0.6,0.101
+Phylloscopus trochilus,van Limburg Stirumvallei X14,0.7,0.115
+Phylloscopus trochilus,van Limburg Stirumvallei X14,0.8,0.134
+Phylloscopus trochilus,van Limburg Stirumvallei X14,0.9,0.168
+Phylloscopus trochilus,Zeeveld Zuid X5,0.4,0.03
+Phylloscopus trochilus,Zeeveld Zuid X5,0.5,0.036000000000000004
+Phylloscopus trochilus,Zeeveld Zuid X5,0.6,0.043000000000000003
+Phylloscopus trochilus,Zeeveld Zuid X5,0.7,0.051000000000000004
+Phylloscopus trochilus,Zeeveld Zuid X5,0.8,0.064
+Phylloscopus trochilus,Zeeveld Zuid X5,0.9,0.09
+Phylloscopus trochilus,Noordoostelijk van Schaarsbergen X1,0.4,0.013000000000000001
+Phylloscopus trochilus,Noordoostelijk van Schaarsbergen X1,0.5,0.017
+Phylloscopus trochilus,Noordoostelijk van Schaarsbergen X1,0.6,0.022
+Phylloscopus trochilus,Noordoostelijk van Schaarsbergen X1,0.7,0.03
+Phylloscopus trochilus,Noordoostelijk van Schaarsbergen X1,0.8,0.044
+Phylloscopus trochilus,Noordoostelijk van Schaarsbergen X1,0.9,0.076
+Phylloscopus trochilus,Jakobselv river,0.4,0.01
+Phylloscopus trochilus,Jakobselv river,0.5,0.012
+Phylloscopus trochilus,Jakobselv river,0.6,0.013000000000000001
+Phylloscopus trochilus,Jakobselv river,0.7,0.016
+Phylloscopus trochilus,Jakobselv river,0.8,0.019
+Phylloscopus trochilus,Jakobselv river,0.9,0.025
+Phylloscopus trochilus,Jakobselv skispor,0.4,0.008
+Phylloscopus trochilus,Jakobselv skispor,0.5,0.012
+Phylloscopus trochilus,Jakobselv skispor,0.6,0.018000000000000002
+Phylloscopus trochilus,Jakobselv skispor,0.7,0.03
+Phylloscopus trochilus,Jakobselv skispor,0.8,0.056
+Phylloscopus trochilus,Jakobselv skispor,0.9,0.14
+Phylloscopus trochilus,Pasvik,0.4,0.01
+Phylloscopus trochilus,Pasvik,0.5,0.01
+Phylloscopus trochilus,Pasvik,0.6,0.01
+Phylloscopus trochilus,Pasvik,0.7,0.01
+Phylloscopus trochilus,Pasvik,0.8,0.01
+Phylloscopus trochilus,Pasvik,0.9,0.01
+Phylloscopus trochilus,Pasvik,0.4,0.01
+Phylloscopus trochilus,Pasvik,0.5,0.01
+Phylloscopus trochilus,Pasvik,0.6,0.01
+Phylloscopus trochilus,Pasvik,0.7,0.01
+Phylloscopus trochilus,Pasvik,0.8,0.01
+Phylloscopus trochilus,Pasvik,0.9,0.01
+Phylloscopus trochilus,Gjokbukta,0.4,0.017
+Phylloscopus trochilus,Gjokbukta,0.5,0.019
+Phylloscopus trochilus,Gjokbukta,0.6,0.022
+Phylloscopus trochilus,Gjokbukta,0.7,0.025
+Phylloscopus trochilus,Gjokbukta,0.8,0.029
+Phylloscopus trochilus,Gjokbukta,0.9,0.038
+Phylloscopus trochilus,Tjaerebukta,0.4,0.022
+Phylloscopus trochilus,Tjaerebukta,0.5,0.026000000000000002
+Phylloscopus trochilus,Tjaerebukta,0.6,0.032
+Phylloscopus trochilus,Tjaerebukta,0.7,0.039
+Phylloscopus trochilus,Tjaerebukta,0.8,0.05
+Phylloscopus trochilus,Tjaerebukta,0.9,0.074
+Turdus merula,Global,0.4,0.097
+Turdus merula,Global,0.5,0.121
+Turdus merula,Global,0.6,0.151
+Turdus merula,Global,0.7,0.193
+Turdus merula,Global,0.8,0.259
+Turdus merula,Global,0.9,0.404
+Turdus merula,Mas de Melons,0.4,0.077
+Turdus merula,Mas de Melons,0.5,0.092
+Turdus merula,Mas de Melons,0.6,0.11
+Turdus merula,Mas de Melons,0.7,0.133
+Turdus merula,Mas de Melons,0.8,0.169
+Turdus merula,Mas de Melons,0.9,0.243
+Turdus merula,Delta del Ebre,0.4,0.129
+Turdus merula,Delta del Ebre,0.5,0.158
+Turdus merula,Delta del Ebre,0.6,0.194
+Turdus merula,Delta del Ebre,0.7,0.242
+Turdus merula,Delta del Ebre,0.8,0.316
+Turdus merula,Delta del Ebre,0.9,0.47500000000000003
+Turdus merula,Osona,0.4,0.124
+Turdus merula,Osona,0.5,0.151
+Turdus merula,Osona,0.6,0.183
+Turdus merula,Osona,0.7,0.227
+Turdus merula,Osona,0.8,0.293
+Turdus merula,Osona,0.9,0.433
+Turdus merula,Cap Lardier,0.4,0.062
+Turdus merula,Cap Lardier,0.5,0.078
+Turdus merula,Cap Lardier,0.6,0.097
+Turdus merula,Cap Lardier,0.7,0.124
+Turdus merula,Cap Lardier,0.8,0.167
+Turdus merula,Cap Lardier,0.9,0.261
+Turdus merula,Vieux Salins,0.4,0.34400000000000003
+Turdus merula,Vieux Salins,0.5,0.401
+Turdus merula,Vieux Salins,0.6,0.46900000000000003
+Turdus merula,Vieux Salins,0.7,0.555
+Turdus merula,Vieux Salins,0.8,0.682
+Turdus merula,Vieux Salins,0.9,0.931
+Turdus merula,Loenderveen,0.4,0.127
+Turdus merula,Loenderveen,0.5,0.153
+Turdus merula,Loenderveen,0.6,0.184
+Turdus merula,Loenderveen,0.7,0.225
+Turdus merula,Loenderveen,0.8,0.28800000000000003
+Turdus merula,Loenderveen,0.9,0.418
+Turdus merula,Hoge Veluwe,0.4,0.065
+Turdus merula,Hoge Veluwe,0.5,0.081
+Turdus merula,Hoge Veluwe,0.6,0.101
+Turdus merula,Hoge Veluwe,0.7,0.129
+Turdus merula,Hoge Veluwe,0.8,0.17300000000000001
+Turdus merula,Hoge Veluwe,0.9,0.271
+Turdus merula,Vall de la cisterna,0.4,0.092
+Turdus merula,Vall de la cisterna,0.5,0.099
+Turdus merula,Vall de la cisterna,0.6,0.106
+Turdus merula,Vall de la cisterna,0.7,0.115
+Turdus merula,Vall de la cisterna,0.8,0.127
+Turdus merula,Vall de la cisterna,0.9,0.146
+Turdus merula,Buda,0.4,0.129
+Turdus merula,Buda,0.5,0.158
+Turdus merula,Buda,0.6,0.194
+Turdus merula,Buda,0.7,0.242
+Turdus merula,Buda,0.8,0.316
+Turdus merula,Buda,0.9,0.47500000000000003
+Turdus merula,Colomer,0.4,0.116
+Turdus merula,Colomer,0.5,0.134
+Turdus merula,Colomer,0.6,0.155
+Turdus merula,Colomer,0.7,0.182
+Turdus merula,Colomer,0.8,0.221
+Turdus merula,Colomer,0.9,0.297
+Turdus merula,Collell,0.4,0.131
+Turdus merula,Collell,0.5,0.168
+Turdus merula,Collell,0.6,0.215
+Turdus merula,Collell,0.7,0.28200000000000003
+Turdus merula,Collell,0.8,0.392
+Turdus merula,Collell,0.9,0.644
+Turdus merula,Can Talaia,0.4,0.136
+Turdus merula,Can Talaia,0.5,0.16
+Turdus merula,Can Talaia,0.6,0.188
+Turdus merula,Can Talaia,0.7,0.225
+Turdus merula,Can Talaia,0.8,0.279
+Turdus merula,Can Talaia,0.9,0.385
+Turdus merula,Prairies,0.4,0.047
+Turdus merula,Prairies,0.5,0.058
+Turdus merula,Prairies,0.6,0.073
+Turdus merula,Prairies,0.7,0.093
+Turdus merula,Prairies,0.8,0.124
+Turdus merula,Prairies,0.9,0.195
+Turdus merula,Octopus,0.4,0.099
+Turdus merula,Octopus,0.5,0.123
+Turdus merula,Octopus,0.6,0.153
+Turdus merula,Octopus,0.7,0.194
+Turdus merula,Octopus,0.8,0.26
+Turdus merula,Octopus,0.9,0.403
+Turdus merula,Gache,0.4,0.054
+Turdus merula,Gache,0.5,0.065
+Turdus merula,Gache,0.6,0.078
+Turdus merula,Gache,0.7,0.096
+Turdus merula,Gache,0.8,0.123
+Turdus merula,Gache,0.9,0.178
+Turdus merula,Vieux Salins East,0.4,0.34400000000000003
+Turdus merula,Vieux Salins East,0.5,0.401
+Turdus merula,Vieux Salins East,0.6,0.46900000000000003
+Turdus merula,Vieux Salins East,0.7,0.555
+Turdus merula,Vieux Salins East,0.8,0.682
+Turdus merula,Vieux Salins East,0.9,0.931
+Turdus merula,Waterleidingplas D3,0.4,0.07200000000000001
+Turdus merula,Waterleidingplas D3,0.5,0.081
+Turdus merula,Waterleidingplas D3,0.6,0.092
+Turdus merula,Waterleidingplas D3,0.7,0.10400000000000001
+Turdus merula,Waterleidingplas D3,0.8,0.122
+Turdus merula,Waterleidingplas D3,0.9,0.156
+Turdus merula,Waterleidingplas D1,0.4,0.17300000000000001
+Turdus merula,Waterleidingplas D1,0.5,0.198
+Turdus merula,Waterleidingplas D1,0.6,0.227
+Turdus merula,Waterleidingplas D1,0.7,0.262
+Turdus merula,Waterleidingplas D1,0.8,0.314
+Turdus merula,Waterleidingplas D1,0.9,0.41100000000000003
+Turdus merula,Noordoostelijk van Schaarsbergen X2,0.4,0.039
+Turdus merula,Noordoostelijk van Schaarsbergen X2,0.5,0.048
+Turdus merula,Noordoostelijk van Schaarsbergen X2,0.6,0.058
+Turdus merula,Noordoostelijk van Schaarsbergen X2,0.7,0.07200000000000001
+Turdus merula,Noordoostelijk van Schaarsbergen X2,0.8,0.094
+Turdus merula,Noordoostelijk van Schaarsbergen X2,0.9,0.139
+Turdus merula,Noordoostelijk van Schaarsbergen X1,0.4,0.093
+Turdus merula,Noordoostelijk van Schaarsbergen X1,0.5,0.116
+Turdus merula,Noordoostelijk van Schaarsbergen X1,0.6,0.14400000000000002
+Turdus merula,Noordoostelijk van Schaarsbergen X1,0.7,0.183
+Turdus merula,Noordoostelijk van Schaarsbergen X1,0.8,0.245
+Turdus merula,Noordoostelijk van Schaarsbergen X1,0.9,0.378
+Erithacus rubecula,Global,0.4,0.078
+Erithacus rubecula,Global,0.5,0.099
+Erithacus rubecula,Global,0.6,0.126
+Erithacus rubecula,Global,0.7,0.165
+Erithacus rubecula,Global,0.8,0.228
+Erithacus rubecula,Global,0.9,0.371
+Erithacus rubecula,Mas de Melons,0.4,0.08700000000000001
+Erithacus rubecula,Mas de Melons,0.5,0.112
+Erithacus rubecula,Mas de Melons,0.6,0.146
+Erithacus rubecula,Mas de Melons,0.7,0.194
+Erithacus rubecula,Mas de Melons,0.8,0.274
+Erithacus rubecula,Mas de Melons,0.9,0.463
+Erithacus rubecula,Delta del Ebre,0.4,0.12
+Erithacus rubecula,Delta del Ebre,0.5,0.151
+Erithacus rubecula,Delta del Ebre,0.6,0.189
+Erithacus rubecula,Delta del Ebre,0.7,0.243
+Erithacus rubecula,Delta del Ebre,0.8,0.33
+Erithacus rubecula,Delta del Ebre,0.9,0.522
+Erithacus rubecula,Osona,0.4,0.064
+Erithacus rubecula,Osona,0.5,0.082
+Erithacus rubecula,Osona,0.6,0.106
+Erithacus rubecula,Osona,0.7,0.14
+Erithacus rubecula,Osona,0.8,0.196
+Erithacus rubecula,Osona,0.9,0.327
+Erithacus rubecula,Cap Lardier,0.4,0.052000000000000005
+Erithacus rubecula,Cap Lardier,0.5,0.068
+Erithacus rubecula,Cap Lardier,0.6,0.09
+Erithacus rubecula,Cap Lardier,0.7,0.122
+Erithacus rubecula,Cap Lardier,0.8,0.177
+Erithacus rubecula,Cap Lardier,0.9,0.31
+Erithacus rubecula,Vieux Salins,0.4,0.138
+Erithacus rubecula,Vieux Salins,0.5,0.17
+Erithacus rubecula,Vieux Salins,0.6,0.209
+Erithacus rubecula,Vieux Salins,0.7,0.262
+Erithacus rubecula,Vieux Salins,0.8,0.34600000000000003
+Erithacus rubecula,Vieux Salins,0.9,0.525
+Erithacus rubecula,Loenderveen,0.4,0.111
+Erithacus rubecula,Loenderveen,0.5,0.134
+Erithacus rubecula,Loenderveen,0.6,0.162
+Erithacus rubecula,Loenderveen,0.7,0.199
+Erithacus rubecula,Loenderveen,0.8,0.256
+Erithacus rubecula,Loenderveen,0.9,0.373
+Erithacus rubecula,Amsterdamse Waterleidingduinen,0.4,0.059000000000000004
+Erithacus rubecula,Amsterdamse Waterleidingduinen,0.5,0.074
+Erithacus rubecula,Amsterdamse Waterleidingduinen,0.6,0.092
+Erithacus rubecula,Amsterdamse Waterleidingduinen,0.7,0.117
+Erithacus rubecula,Amsterdamse Waterleidingduinen,0.8,0.157
+Erithacus rubecula,Amsterdamse Waterleidingduinen,0.9,0.245
+Erithacus rubecula,Hoge Veluwe,0.4,0.08
+Erithacus rubecula,Hoge Veluwe,0.5,0.101
+Erithacus rubecula,Hoge Veluwe,0.6,0.127
+Erithacus rubecula,Hoge Veluwe,0.7,0.162
+Erithacus rubecula,Hoge Veluwe,0.8,0.22
+Erithacus rubecula,Hoge Veluwe,0.9,0.34900000000000003
+Erithacus rubecula,Vall de la cisterna,0.4,0.18
+Erithacus rubecula,Vall de la cisterna,0.5,0.216
+Erithacus rubecula,Vall de la cisterna,0.6,0.258
+Erithacus rubecula,Vall de la cisterna,0.7,0.313
+Erithacus rubecula,Vall de la cisterna,0.8,0.397
+Erithacus rubecula,Vall de la cisterna,0.9,0.5670000000000001
+Erithacus rubecula,Canal Vell,0.4,0.12
+Erithacus rubecula,Canal Vell,0.5,0.137
+Erithacus rubecula,Canal Vell,0.6,0.157
+Erithacus rubecula,Canal Vell,0.7,0.183
+Erithacus rubecula,Canal Vell,0.8,0.219
+Erithacus rubecula,Canal Vell,0.9,0.28800000000000003
+Erithacus rubecula,Buda,0.4,0.059000000000000004
+Erithacus rubecula,Buda,0.5,0.088
+Erithacus rubecula,Buda,0.6,0.13
+Erithacus rubecula,Buda,0.7,0.199
+Erithacus rubecula,Buda,0.8,0.334
+Erithacus rubecula,Buda,0.9,0.732
+Erithacus rubecula,Colomer,0.4,0.055
+Erithacus rubecula,Colomer,0.5,0.068
+Erithacus rubecula,Colomer,0.6,0.085
+Erithacus rubecula,Colomer,0.7,0.108
+Erithacus rubecula,Colomer,0.8,0.146
+Erithacus rubecula,Colomer,0.9,0.227
+Erithacus rubecula,Collell,0.4,0.08700000000000001
+Erithacus rubecula,Collell,0.5,0.109
+Erithacus rubecula,Collell,0.6,0.137
+Erithacus rubecula,Collell,0.7,0.176
+Erithacus rubecula,Collell,0.8,0.23800000000000002
+Erithacus rubecula,Collell,0.9,0.377
+Erithacus rubecula,Can Talaia,0.4,0.054
+Erithacus rubecula,Can Talaia,0.5,0.073
+Erithacus rubecula,Can Talaia,0.6,0.098
+Erithacus rubecula,Can Talaia,0.7,0.137
+Erithacus rubecula,Can Talaia,0.8,0.20500000000000002
+Erithacus rubecula,Can Talaia,0.9,0.378
+Erithacus rubecula,Prairies,0.4,0.09
+Erithacus rubecula,Prairies,0.5,0.114
+Erithacus rubecula,Prairies,0.6,0.146
+Erithacus rubecula,Prairies,0.7,0.19
+Erithacus rubecula,Prairies,0.8,0.263
+Erithacus rubecula,Prairies,0.9,0.428
+Erithacus rubecula,Octopus,0.4,0.044
+Erithacus rubecula,Octopus,0.5,0.059000000000000004
+Erithacus rubecula,Octopus,0.6,0.079
+Erithacus rubecula,Octopus,0.7,0.109
+Erithacus rubecula,Octopus,0.8,0.162
+Erithacus rubecula,Octopus,0.9,0.294
+Erithacus rubecula,Gache,0.4,0.035
+Erithacus rubecula,Gache,0.5,0.045
+Erithacus rubecula,Gache,0.6,0.059000000000000004
+Erithacus rubecula,Gache,0.7,0.078
+Erithacus rubecula,Gache,0.8,0.11
+Erithacus rubecula,Gache,0.9,0.187
+Erithacus rubecula,Vieux Salins Center,0.4,0.196
+Erithacus rubecula,Vieux Salins Center,0.5,0.233
+Erithacus rubecula,Vieux Salins Center,0.6,0.278
+Erithacus rubecula,Vieux Salins Center,0.7,0.336
+Erithacus rubecula,Vieux Salins Center,0.8,0.424
+Erithacus rubecula,Vieux Salins Center,0.9,0.602
+Erithacus rubecula,Vieux Salins East,0.4,0.129
+Erithacus rubecula,Vieux Salins East,0.5,0.157
+Erithacus rubecula,Vieux Salins East,0.6,0.192
+Erithacus rubecula,Vieux Salins East,0.7,0.23800000000000002
+Erithacus rubecula,Vieux Salins East,0.8,0.309
+Erithacus rubecula,Vieux Salins East,0.9,0.459
+Erithacus rubecula,Vieux Salins West,0.4,0.10200000000000001
+Erithacus rubecula,Vieux Salins West,0.5,0.13
+Erithacus rubecula,Vieux Salins West,0.6,0.165
+Erithacus rubecula,Vieux Salins West,0.7,0.215
+Erithacus rubecula,Vieux Salins West,0.8,0.297
+Erithacus rubecula,Vieux Salins West,0.9,0.481
+Erithacus rubecula,Waterleidingplas D3,0.4,0.164
+Erithacus rubecula,Waterleidingplas D3,0.5,0.191
+Erithacus rubecula,Waterleidingplas D3,0.6,0.221
+Erithacus rubecula,Waterleidingplas D3,0.7,0.26
+Erithacus rubecula,Waterleidingplas D3,0.8,0.317
+Erithacus rubecula,Waterleidingplas D3,0.9,0.427
+Erithacus rubecula,Waterleidingplas D2,0.4,0.067
+Erithacus rubecula,Waterleidingplas D2,0.5,0.079
+Erithacus rubecula,Waterleidingplas D2,0.6,0.093
+Erithacus rubecula,Waterleidingplas D2,0.7,0.11
+Erithacus rubecula,Waterleidingplas D2,0.8,0.137
+Erithacus rubecula,Waterleidingplas D2,0.9,0.189
+Erithacus rubecula,Waterleidingplas D1,0.4,0.081
+Erithacus rubecula,Waterleidingplas D1,0.5,0.10300000000000001
+Erithacus rubecula,Waterleidingplas D1,0.6,0.132
+Erithacus rubecula,Waterleidingplas D1,0.7,0.17200000000000001
+Erithacus rubecula,Waterleidingplas D1,0.8,0.23800000000000002
+Erithacus rubecula,Waterleidingplas D1,0.9,0.39
+Erithacus rubecula,van Limburg Stirumvallei X14,0.4,0.088
+Erithacus rubecula,van Limburg Stirumvallei X14,0.5,0.112
+Erithacus rubecula,van Limburg Stirumvallei X14,0.6,0.14400000000000002
+Erithacus rubecula,van Limburg Stirumvallei X14,0.7,0.189
+Erithacus rubecula,van Limburg Stirumvallei X14,0.8,0.264
+Erithacus rubecula,van Limburg Stirumvallei X14,0.9,0.434
+Erithacus rubecula,Zeeveld Nord X1,0.4,0.028
+Erithacus rubecula,Zeeveld Nord X1,0.5,0.035
+Erithacus rubecula,Zeeveld Nord X1,0.6,0.044
+Erithacus rubecula,Zeeveld Nord X1,0.7,0.056
+Erithacus rubecula,Zeeveld Nord X1,0.8,0.075
+Erithacus rubecula,Zeeveld Nord X1,0.9,0.11800000000000001
+Erithacus rubecula,Zeeveld Zuid X5,0.4,0.054
+Erithacus rubecula,Zeeveld Zuid X5,0.5,0.064
+Erithacus rubecula,Zeeveld Zuid X5,0.6,0.076
+Erithacus rubecula,Zeeveld Zuid X5,0.7,0.092
+Erithacus rubecula,Zeeveld Zuid X5,0.8,0.115
+Erithacus rubecula,Zeeveld Zuid X5,0.9,0.162
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X2,0.4,0.10300000000000001
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X2,0.5,0.122
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X2,0.6,0.145
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X2,0.7,0.176
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X2,0.8,0.221
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X2,0.9,0.313
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X3,0.4,0.07100000000000001
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X3,0.5,0.092
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X3,0.6,0.11900000000000001
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X3,0.7,0.157
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X3,0.8,0.22
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X3,0.9,0.368
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X1,0.4,0.069
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X1,0.5,0.089
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X1,0.6,0.116
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X1,0.7,0.153
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X1,0.8,0.216
+Erithacus rubecula,Noordoostelijk van Schaarsbergen X1,0.9,0.362
+Troglodytes troglodytes,Global,0.4,0.077
+Troglodytes troglodytes,Global,0.5,0.10300000000000001
+Troglodytes troglodytes,Global,0.6,0.138
+Troglodytes troglodytes,Global,0.7,0.189
+Troglodytes troglodytes,Global,0.8,0.278
+Troglodytes troglodytes,Global,0.9,0.496
+Troglodytes troglodytes,Delta del Ebre,0.4,0.073
+Troglodytes troglodytes,Delta del Ebre,0.5,0.098
+Troglodytes troglodytes,Delta del Ebre,0.6,0.132
+Troglodytes troglodytes,Delta del Ebre,0.7,0.182
+Troglodytes troglodytes,Delta del Ebre,0.8,0.27
+Troglodytes troglodytes,Delta del Ebre,0.9,0.487
+Troglodytes troglodytes,Osona,0.4,0.40700000000000003
+Troglodytes troglodytes,Osona,0.5,0.535
+Troglodytes troglodytes,Osona,0.6,0.7030000000000001
+Troglodytes troglodytes,Osona,0.7,0.9460000000000001
+Troglodytes troglodytes,Osona,0.8,1.0
+Troglodytes troglodytes,Osona,0.9,1.0
+Troglodytes troglodytes,Cap Lardier,0.4,0.182
+Troglodytes troglodytes,Cap Lardier,0.5,0.227
+Troglodytes troglodytes,Cap Lardier,0.6,0.28300000000000003
+Troglodytes troglodytes,Cap Lardier,0.7,0.36
+Troglodytes troglodytes,Cap Lardier,0.8,0.483
+Troglodytes troglodytes,Cap Lardier,0.9,0.752
+Troglodytes troglodytes,Vieux Salins,0.4,0.261
+Troglodytes troglodytes,Vieux Salins,0.5,0.312
+Troglodytes troglodytes,Vieux Salins,0.6,0.373
+Troglodytes troglodytes,Vieux Salins,0.7,0.453
+Troglodytes troglodytes,Vieux Salins,0.8,0.5740000000000001
+Troglodytes troglodytes,Vieux Salins,0.9,0.8200000000000001
+Troglodytes troglodytes,Loenderveen,0.4,0.06
+Troglodytes troglodytes,Loenderveen,0.5,0.076
+Troglodytes troglodytes,Loenderveen,0.6,0.096
+Troglodytes troglodytes,Loenderveen,0.7,0.124
+Troglodytes troglodytes,Loenderveen,0.8,0.169
+Troglodytes troglodytes,Loenderveen,0.9,0.27
+Troglodytes troglodytes,Amsterdamse Waterleidingduinen,0.4,0.058
+Troglodytes troglodytes,Amsterdamse Waterleidingduinen,0.5,0.07100000000000001
+Troglodytes troglodytes,Amsterdamse Waterleidingduinen,0.6,0.08600000000000001
+Troglodytes troglodytes,Amsterdamse Waterleidingduinen,0.7,0.107
+Troglodytes troglodytes,Amsterdamse Waterleidingduinen,0.8,0.138
+Troglodytes troglodytes,Amsterdamse Waterleidingduinen,0.9,0.20500000000000002
+Troglodytes troglodytes,Hoge Veluwe,0.4,0.026000000000000002
+Troglodytes troglodytes,Hoge Veluwe,0.5,0.036000000000000004
+Troglodytes troglodytes,Hoge Veluwe,0.6,0.051000000000000004
+Troglodytes troglodytes,Hoge Veluwe,0.7,0.074
+Troglodytes troglodytes,Hoge Veluwe,0.8,0.117
+Troglodytes troglodytes,Hoge Veluwe,0.9,0.233
+Troglodytes troglodytes,Canal Vell,0.4,0.073
+Troglodytes troglodytes,Canal Vell,0.5,0.098
+Troglodytes troglodytes,Canal Vell,0.6,0.132
+Troglodytes troglodytes,Canal Vell,0.7,0.182
+Troglodytes troglodytes,Canal Vell,0.8,0.27
+Troglodytes troglodytes,Canal Vell,0.9,0.487
+Troglodytes troglodytes,Collell,0.4,0.40700000000000003
+Troglodytes troglodytes,Collell,0.5,0.535
+Troglodytes troglodytes,Collell,0.6,0.7030000000000001
+Troglodytes troglodytes,Collell,0.7,0.9460000000000001
+Troglodytes troglodytes,Collell,0.8,1.0
+Troglodytes troglodytes,Collell,0.9,1.0
+Troglodytes troglodytes,Prairies,0.4,0.161
+Troglodytes troglodytes,Prairies,0.5,0.211
+Troglodytes troglodytes,Prairies,0.6,0.276
+Troglodytes troglodytes,Prairies,0.7,0.37
+Troglodytes troglodytes,Prairies,0.8,0.528
+Troglodytes troglodytes,Prairies,0.9,0.905
+Troglodytes troglodytes,Octopus,0.4,0.256
+Troglodytes troglodytes,Octopus,0.5,0.293
+Troglodytes troglodytes,Octopus,0.6,0.336
+Troglodytes troglodytes,Octopus,0.7,0.389
+Troglodytes troglodytes,Octopus,0.8,0.466
+Troglodytes troglodytes,Octopus,0.9,0.611
+Troglodytes troglodytes,Gache,0.4,0.127
+Troglodytes troglodytes,Gache,0.5,0.169
+Troglodytes troglodytes,Gache,0.6,0.223
+Troglodytes troglodytes,Gache,0.7,0.303
+Troglodytes troglodytes,Gache,0.8,0.44
+Troglodytes troglodytes,Gache,0.9,0.77
+Troglodytes troglodytes,Vieux Salins Center,0.4,0.157
+Troglodytes troglodytes,Vieux Salins Center,0.5,0.181
+Troglodytes troglodytes,Vieux Salins Center,0.6,0.20700000000000002
+Troglodytes troglodytes,Vieux Salins Center,0.7,0.241
+Troglodytes troglodytes,Vieux Salins Center,0.8,0.289
+Troglodytes troglodytes,Vieux Salins Center,0.9,0.382
+Troglodytes troglodytes,Vieux Salins East,0.4,0.363
+Troglodytes troglodytes,Vieux Salins East,0.5,0.402
+Troglodytes troglodytes,Vieux Salins East,0.6,0.445
+Troglodytes troglodytes,Vieux Salins East,0.7,0.497
+Troglodytes troglodytes,Vieux Salins East,0.8,0.5700000000000001
+Troglodytes troglodytes,Vieux Salins East,0.9,0.6980000000000001
+Troglodytes troglodytes,Vieux Salins West,0.4,0.385
+Troglodytes troglodytes,Vieux Salins West,0.5,0.47400000000000003
+Troglodytes troglodytes,Vieux Salins West,0.6,0.583
+Troglodytes troglodytes,Vieux Salins West,0.7,0.731
+Troglodytes troglodytes,Vieux Salins West,0.8,0.964
+Troglodytes troglodytes,Vieux Salins West,0.9,1.0
+Troglodytes troglodytes,Waterleidingplas D3,0.4,0.037
+Troglodytes troglodytes,Waterleidingplas D3,0.5,0.046
+Troglodytes troglodytes,Waterleidingplas D3,0.6,0.056
+Troglodytes troglodytes,Waterleidingplas D3,0.7,0.07
+Troglodytes troglodytes,Waterleidingplas D3,0.8,0.093
+Troglodytes troglodytes,Waterleidingplas D3,0.9,0.14100000000000001
+Troglodytes troglodytes,Waterleidingplas D2,0.4,0.1
+Troglodytes troglodytes,Waterleidingplas D2,0.5,0.11800000000000001
+Troglodytes troglodytes,Waterleidingplas D2,0.6,0.139
+Troglodytes troglodytes,Waterleidingplas D2,0.7,0.167
+Troglodytes troglodytes,Waterleidingplas D2,0.8,0.209
+Troglodytes troglodytes,Waterleidingplas D2,0.9,0.292
+Troglodytes troglodytes,Waterleidingplas D1,0.4,0.068
+Troglodytes troglodytes,Waterleidingplas D1,0.5,0.084
+Troglodytes troglodytes,Waterleidingplas D1,0.6,0.10300000000000001
+Troglodytes troglodytes,Waterleidingplas D1,0.7,0.128
+Troglodytes troglodytes,Waterleidingplas D1,0.8,0.168
+Troglodytes troglodytes,Waterleidingplas D1,0.9,0.252
+Troglodytes troglodytes,van Limburg Stirumvallei X14,0.4,0.057
+Troglodytes troglodytes,van Limburg Stirumvallei X14,0.5,0.073
+Troglodytes troglodytes,van Limburg Stirumvallei X14,0.6,0.095
+Troglodytes troglodytes,van Limburg Stirumvallei X14,0.7,0.125
+Troglodytes troglodytes,van Limburg Stirumvallei X14,0.8,0.176
+Troglodytes troglodytes,van Limburg Stirumvallei X14,0.9,0.294
+Troglodytes troglodytes,Zeeveld Nord X1,0.4,0.106
+Troglodytes troglodytes,Zeeveld Nord X1,0.5,0.12
+Troglodytes troglodytes,Zeeveld Nord X1,0.6,0.137
+Troglodytes troglodytes,Zeeveld Nord X1,0.7,0.157
+Troglodytes troglodytes,Zeeveld Nord X1,0.8,0.187
+Troglodytes troglodytes,Zeeveld Nord X1,0.9,0.242
+Troglodytes troglodytes,Zeeveld Zuid X5,0.4,0.021
+Troglodytes troglodytes,Zeeveld Zuid X5,0.5,0.026000000000000002
+Troglodytes troglodytes,Zeeveld Zuid X5,0.6,0.033
+Troglodytes troglodytes,Zeeveld Zuid X5,0.7,0.043000000000000003
+Troglodytes troglodytes,Zeeveld Zuid X5,0.8,0.059000000000000004
+Troglodytes troglodytes,Zeeveld Zuid X5,0.9,0.095
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X2,0.4,0.006
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X2,0.5,0.009000000000000001
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X2,0.6,0.012
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X2,0.7,0.018000000000000002
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X2,0.8,0.028
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X2,0.9,0.058
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X3,0.4,0.164
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X3,0.5,0.194
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X3,0.6,0.229
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X3,0.7,0.274
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X3,0.8,0.342
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X3,0.9,0.47800000000000004
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X1,0.4,0.038
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X1,0.5,0.049
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X1,0.6,0.063
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X1,0.7,0.083
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X1,0.8,0.117
+Troglodytes troglodytes,Noordoostelijk van Schaarsbergen X1,0.9,0.194
+Emberiza schoeniclus,Global,0.4,0.062
+Emberiza schoeniclus,Global,0.5,0.093
+Emberiza schoeniclus,Global,0.6,0.14
+Emberiza schoeniclus,Global,0.7,0.22
+Emberiza schoeniclus,Global,0.8,0.379
+Emberiza schoeniclus,Global,0.9,0.863
+Emberiza schoeniclus,Mas de Melons,0.4,1.0
+Emberiza schoeniclus,Mas de Melons,0.5,1.0
+Emberiza schoeniclus,Mas de Melons,0.6,1.0
+Emberiza schoeniclus,Mas de Melons,0.7,1.0
+Emberiza schoeniclus,Mas de Melons,0.8,1.0
+Emberiza schoeniclus,Mas de Melons,0.9,1.0
+Emberiza schoeniclus,Delta del Ebre,0.4,0.046
+Emberiza schoeniclus,Delta del Ebre,0.5,0.059000000000000004
+Emberiza schoeniclus,Delta del Ebre,0.6,0.076
+Emberiza schoeniclus,Delta del Ebre,0.7,0.1
+Emberiza schoeniclus,Delta del Ebre,0.8,0.139
+Emberiza schoeniclus,Delta del Ebre,0.9,0.231
+Emberiza schoeniclus,Osona,0.4,0.28600000000000003
+Emberiza schoeniclus,Osona,0.5,0.338
+Emberiza schoeniclus,Osona,0.6,0.4
+Emberiza schoeniclus,Osona,0.7,0.48
+Emberiza schoeniclus,Osona,0.8,0.6
+Emberiza schoeniclus,Osona,0.9,0.839
+Emberiza schoeniclus,Vieux Salins,0.4,0.488
+Emberiza schoeniclus,Vieux Salins,0.5,0.557
+Emberiza schoeniclus,Vieux Salins,0.6,0.637
+Emberiza schoeniclus,Vieux Salins,0.7,0.736
+Emberiza schoeniclus,Vieux Salins,0.8,0.878
+Emberiza schoeniclus,Vieux Salins,0.9,1.0
+Emberiza schoeniclus,Loenderveen,0.4,0.043000000000000003
+Emberiza schoeniclus,Loenderveen,0.5,0.055
+Emberiza schoeniclus,Loenderveen,0.6,0.07100000000000001
+Emberiza schoeniclus,Loenderveen,0.7,0.093
+Emberiza schoeniclus,Loenderveen,0.8,0.129
+Emberiza schoeniclus,Loenderveen,0.9,0.213
+Emberiza schoeniclus,Amsterdamse Waterleidingduinen,0.4,0.089
+Emberiza schoeniclus,Amsterdamse Waterleidingduinen,0.5,0.12
+Emberiza schoeniclus,Amsterdamse Waterleidingduinen,0.6,0.162
+Emberiza schoeniclus,Amsterdamse Waterleidingduinen,0.7,0.226
+Emberiza schoeniclus,Amsterdamse Waterleidingduinen,0.8,0.337
+Emberiza schoeniclus,Amsterdamse Waterleidingduinen,0.9,0.616
+Emberiza schoeniclus,Varanger,0.4,0.027
+Emberiza schoeniclus,Varanger,0.5,0.035
+Emberiza schoeniclus,Varanger,0.6,0.044
+Emberiza schoeniclus,Varanger,0.7,0.057
+Emberiza schoeniclus,Varanger,0.8,0.077
+Emberiza schoeniclus,Varanger,0.9,0.124
+Emberiza schoeniclus,Pasvik,0.4,0.006
+Emberiza schoeniclus,Pasvik,0.5,0.009000000000000001
+Emberiza schoeniclus,Pasvik,0.6,0.013000000000000001
+Emberiza schoeniclus,Pasvik,0.7,0.019
+Emberiza schoeniclus,Pasvik,0.8,0.031
+Emberiza schoeniclus,Pasvik,0.9,0.063
+Emberiza schoeniclus,Canal Vell,0.4,0.03
+Emberiza schoeniclus,Canal Vell,0.5,0.04
+Emberiza schoeniclus,Canal Vell,0.6,0.054
+Emberiza schoeniclus,Canal Vell,0.7,0.075
+Emberiza schoeniclus,Canal Vell,0.8,0.113
+Emberiza schoeniclus,Canal Vell,0.9,0.20600000000000002
+Emberiza schoeniclus,Colomer,0.4,0.331
+Emberiza schoeniclus,Colomer,0.5,0.388
+Emberiza schoeniclus,Colomer,0.6,0.455
+Emberiza schoeniclus,Colomer,0.7,0.542
+Emberiza schoeniclus,Colomer,0.8,0.67
+Emberiza schoeniclus,Colomer,0.9,0.923
+Emberiza schoeniclus,Collell,0.4,0.248
+Emberiza schoeniclus,Collell,0.5,0.294
+Emberiza schoeniclus,Collell,0.6,0.34800000000000003
+Emberiza schoeniclus,Collell,0.7,0.418
+Emberiza schoeniclus,Collell,0.8,0.523
+Emberiza schoeniclus,Collell,0.9,0.733
+Emberiza schoeniclus,Vieux Salins Center,0.4,0.584
+Emberiza schoeniclus,Vieux Salins Center,0.5,0.626
+Emberiza schoeniclus,Vieux Salins Center,0.6,0.672
+Emberiza schoeniclus,Vieux Salins Center,0.7,0.725
+Emberiza schoeniclus,Vieux Salins Center,0.8,0.797
+Emberiza schoeniclus,Vieux Salins Center,0.9,0.917
+Emberiza schoeniclus,Vieux Salins East,0.4,0.377
+Emberiza schoeniclus,Vieux Salins East,0.5,0.437
+Emberiza schoeniclus,Vieux Salins East,0.6,0.506
+Emberiza schoeniclus,Vieux Salins East,0.7,0.594
+Emberiza schoeniclus,Vieux Salins East,0.8,0.723
+Emberiza schoeniclus,Vieux Salins East,0.9,0.97
+Emberiza schoeniclus,Vieux Salins West,0.4,0.532
+Emberiza schoeniclus,Vieux Salins West,0.5,0.625
+Emberiza schoeniclus,Vieux Salins West,0.6,0.735
+Emberiza schoeniclus,Vieux Salins West,0.7,0.876
+Emberiza schoeniclus,Vieux Salins West,0.8,1.0
+Emberiza schoeniclus,Vieux Salins West,0.9,1.0
+Emberiza schoeniclus,Waterleidingplas D3,0.4,0.027
+Emberiza schoeniclus,Waterleidingplas D3,0.5,0.038
+Emberiza schoeniclus,Waterleidingplas D3,0.6,0.052000000000000005
+Emberiza schoeniclus,Waterleidingplas D3,0.7,0.074
+Emberiza schoeniclus,Waterleidingplas D3,0.8,0.113
+Emberiza schoeniclus,Waterleidingplas D3,0.9,0.217
+Emberiza schoeniclus,Waterleidingplas D2,0.4,0.02
+Emberiza schoeniclus,Waterleidingplas D2,0.5,0.026000000000000002
+Emberiza schoeniclus,Waterleidingplas D2,0.6,0.033
+Emberiza schoeniclus,Waterleidingplas D2,0.7,0.043000000000000003
+Emberiza schoeniclus,Waterleidingplas D2,0.8,0.059000000000000004
+Emberiza schoeniclus,Waterleidingplas D2,0.9,0.097
+Emberiza schoeniclus,Waterleidingplas D1,0.4,0.089
+Emberiza schoeniclus,Waterleidingplas D1,0.5,0.10400000000000001
+Emberiza schoeniclus,Waterleidingplas D1,0.6,0.121
+Emberiza schoeniclus,Waterleidingplas D1,0.7,0.14300000000000002
+Emberiza schoeniclus,Waterleidingplas D1,0.8,0.176
+Emberiza schoeniclus,Waterleidingplas D1,0.9,0.24
+Emberiza schoeniclus,van Limburg Stirumvallei X14,0.4,0.024
+Emberiza schoeniclus,van Limburg Stirumvallei X14,0.5,0.036000000000000004
+Emberiza schoeniclus,van Limburg Stirumvallei X14,0.6,0.054
+Emberiza schoeniclus,van Limburg Stirumvallei X14,0.7,0.084
+Emberiza schoeniclus,van Limburg Stirumvallei X14,0.8,0.14400000000000002
+Emberiza schoeniclus,van Limburg Stirumvallei X14,0.9,0.325
+Emberiza schoeniclus,Zeeveld Zuid X5,0.4,0.195
+Emberiza schoeniclus,Zeeveld Zuid X5,0.5,0.23600000000000002
+Emberiza schoeniclus,Zeeveld Zuid X5,0.6,0.28700000000000003
+Emberiza schoeniclus,Zeeveld Zuid X5,0.7,0.354
+Emberiza schoeniclus,Zeeveld Zuid X5,0.8,0.459
+Emberiza schoeniclus,Zeeveld Zuid X5,0.9,0.676
+Emberiza schoeniclus,Jakobselv river,0.4,0.017
+Emberiza schoeniclus,Jakobselv river,0.5,0.022
+Emberiza schoeniclus,Jakobselv river,0.6,0.03
+Emberiza schoeniclus,Jakobselv river,0.7,0.042
+Emberiza schoeniclus,Jakobselv river,0.8,0.063
+Emberiza schoeniclus,Jakobselv river,0.9,0.115
+Emberiza schoeniclus,Jakobselv skispor,0.4,0.028
+Emberiza schoeniclus,Jakobselv skispor,0.5,0.035
+Emberiza schoeniclus,Jakobselv skispor,0.6,0.044
+Emberiza schoeniclus,Jakobselv skispor,0.7,0.056
+Emberiza schoeniclus,Jakobselv skispor,0.8,0.075
+Emberiza schoeniclus,Jakobselv skispor,0.9,0.117
+Emberiza schoeniclus,Varangerbotn naturreservat,0.4,0.042
+Emberiza schoeniclus,Varangerbotn naturreservat,0.5,0.051000000000000004
+Emberiza schoeniclus,Varangerbotn naturreservat,0.6,0.062
+Emberiza schoeniclus,Varangerbotn naturreservat,0.7,0.076
+Emberiza schoeniclus,Varangerbotn naturreservat,0.8,0.097
+Emberiza schoeniclus,Varangerbotn naturreservat,0.9,0.14300000000000002
+Emberiza schoeniclus,Skoytnes,0.4,0.022
+Emberiza schoeniclus,Skoytnes,0.5,0.029
+Emberiza schoeniclus,Skoytnes,0.6,0.038
+Emberiza schoeniclus,Skoytnes,0.7,0.05
+Emberiza schoeniclus,Skoytnes,0.8,0.07200000000000001
+Emberiza schoeniclus,Skoytnes,0.9,0.124
+Emberiza schoeniclus,Gjokbukta,0.4,0.003
+Emberiza schoeniclus,Gjokbukta,0.5,0.004
+Emberiza schoeniclus,Gjokbukta,0.6,0.005
+Emberiza schoeniclus,Gjokbukta,0.7,0.007
+Emberiza schoeniclus,Gjokbukta,0.8,0.01
+Emberiza schoeniclus,Gjokbukta,0.9,0.02
+Emberiza schoeniclus,Tjaerebukta,0.4,0.0
+Emberiza schoeniclus,Tjaerebukta,0.5,0.0
+Emberiza schoeniclus,Tjaerebukta,0.6,0.0
+Emberiza schoeniclus,Tjaerebukta,0.7,0.0
+Emberiza schoeniclus,Tjaerebukta,0.8,0.0
+Emberiza schoeniclus,Tjaerebukta,0.9,0.0
+Fringilla coelebs,Global,0.4,0.023
+Fringilla coelebs,Global,0.5,0.03
+Fringilla coelebs,Global,0.6,0.04
+Fringilla coelebs,Global,0.7,0.054
+Fringilla coelebs,Global,0.8,0.079
+Fringilla coelebs,Global,0.9,0.14100000000000001
+Fringilla coelebs,Mas de Melons,0.4,0.029
+Fringilla coelebs,Mas de Melons,0.5,0.036000000000000004
+Fringilla coelebs,Mas de Melons,0.6,0.044
+Fringilla coelebs,Mas de Melons,0.7,0.055
+Fringilla coelebs,Mas de Melons,0.8,0.073
+Fringilla coelebs,Mas de Melons,0.9,0.112
+Fringilla coelebs,Delta del Ebre,0.4,0.082
+Fringilla coelebs,Delta del Ebre,0.5,0.097
+Fringilla coelebs,Delta del Ebre,0.6,0.115
+Fringilla coelebs,Delta del Ebre,0.7,0.139
+Fringilla coelebs,Delta del Ebre,0.8,0.17500000000000002
+Fringilla coelebs,Delta del Ebre,0.9,0.248
+Fringilla coelebs,Osona,0.4,0.031
+Fringilla coelebs,Osona,0.5,0.041
+Fringilla coelebs,Osona,0.6,0.054
+Fringilla coelebs,Osona,0.7,0.07200000000000001
+Fringilla coelebs,Osona,0.8,0.10400000000000001
+Fringilla coelebs,Osona,0.9,0.181
+Fringilla coelebs,Cap Lardier,0.4,0.02
+Fringilla coelebs,Cap Lardier,0.5,0.026000000000000002
+Fringilla coelebs,Cap Lardier,0.6,0.035
+Fringilla coelebs,Cap Lardier,0.7,0.048
+Fringilla coelebs,Cap Lardier,0.8,0.069
+Fringilla coelebs,Cap Lardier,0.9,0.123
+Fringilla coelebs,Vieux Salins,0.4,0.015
+Fringilla coelebs,Vieux Salins,0.5,0.019
+Fringilla coelebs,Vieux Salins,0.6,0.024
+Fringilla coelebs,Vieux Salins,0.7,0.032
+Fringilla coelebs,Vieux Salins,0.8,0.045
+Fringilla coelebs,Vieux Salins,0.9,0.074
+Fringilla coelebs,Loenderveen,0.4,0.017
+Fringilla coelebs,Loenderveen,0.5,0.022
+Fringilla coelebs,Loenderveen,0.6,0.029
+Fringilla coelebs,Loenderveen,0.7,0.04
+Fringilla coelebs,Loenderveen,0.8,0.057
+Fringilla coelebs,Loenderveen,0.9,0.101
+Fringilla coelebs,Amsterdamse Waterleidingduinen,0.4,0.041
+Fringilla coelebs,Amsterdamse Waterleidingduinen,0.5,0.052000000000000005
+Fringilla coelebs,Amsterdamse Waterleidingduinen,0.6,0.066
+Fringilla coelebs,Amsterdamse Waterleidingduinen,0.7,0.08700000000000001
+Fringilla coelebs,Amsterdamse Waterleidingduinen,0.8,0.12
+Fringilla coelebs,Amsterdamse Waterleidingduinen,0.9,0.197
+Fringilla coelebs,Hoge Veluwe,0.4,0.005
+Fringilla coelebs,Hoge Veluwe,0.5,0.007
+Fringilla coelebs,Hoge Veluwe,0.6,0.01
+Fringilla coelebs,Hoge Veluwe,0.7,0.014
+Fringilla coelebs,Hoge Veluwe,0.8,0.022
+Fringilla coelebs,Hoge Veluwe,0.9,0.046
+Fringilla coelebs,Vall de la cisterna,0.4,0.001
+Fringilla coelebs,Vall de la cisterna,0.5,0.002
+Fringilla coelebs,Vall de la cisterna,0.6,0.003
+Fringilla coelebs,Vall de la cisterna,0.7,0.004
+Fringilla coelebs,Vall de la cisterna,0.8,0.007
+Fringilla coelebs,Vall de la cisterna,0.9,0.017
+Fringilla coelebs,Buda,0.4,0.082
+Fringilla coelebs,Buda,0.5,0.097
+Fringilla coelebs,Buda,0.6,0.115
+Fringilla coelebs,Buda,0.7,0.139
+Fringilla coelebs,Buda,0.8,0.17500000000000002
+Fringilla coelebs,Buda,0.9,0.248
+Fringilla coelebs,Colomer,0.4,0.029
+Fringilla coelebs,Colomer,0.5,0.037
+Fringilla coelebs,Colomer,0.6,0.049
+Fringilla coelebs,Colomer,0.7,0.066
+Fringilla coelebs,Colomer,0.8,0.094
+Fringilla coelebs,Colomer,0.9,0.16
+Fringilla coelebs,Collell,0.4,0.039
+Fringilla coelebs,Collell,0.5,0.051000000000000004
+Fringilla coelebs,Collell,0.6,0.068
+Fringilla coelebs,Collell,0.7,0.094
+Fringilla coelebs,Collell,0.8,0.138
+Fringilla coelebs,Collell,0.9,0.245
+Fringilla coelebs,Can Talaia,0.4,0.028
+Fringilla coelebs,Can Talaia,0.5,0.036000000000000004
+Fringilla coelebs,Can Talaia,0.6,0.047
+Fringilla coelebs,Can Talaia,0.7,0.062
+Fringilla coelebs,Can Talaia,0.8,0.088
+Fringilla coelebs,Can Talaia,0.9,0.148
+Fringilla coelebs,Prairies,0.4,0.037
+Fringilla coelebs,Prairies,0.5,0.05
+Fringilla coelebs,Prairies,0.6,0.068
+Fringilla coelebs,Prairies,0.7,0.095
+Fringilla coelebs,Prairies,0.8,0.14400000000000002
+Fringilla coelebs,Prairies,0.9,0.269
+Fringilla coelebs,Octopus,0.4,0.013000000000000001
+Fringilla coelebs,Octopus,0.5,0.014
+Fringilla coelebs,Octopus,0.6,0.015
+Fringilla coelebs,Octopus,0.7,0.017
+Fringilla coelebs,Octopus,0.8,0.019
+Fringilla coelebs,Octopus,0.9,0.023
+Fringilla coelebs,Gache,0.4,0.019
+Fringilla coelebs,Gache,0.5,0.024
+Fringilla coelebs,Gache,0.6,0.03
+Fringilla coelebs,Gache,0.7,0.038
+Fringilla coelebs,Gache,0.8,0.051000000000000004
+Fringilla coelebs,Gache,0.9,0.08
+Fringilla coelebs,Vieux Salins Center,0.4,0.027
+Fringilla coelebs,Vieux Salins Center,0.5,0.035
+Fringilla coelebs,Vieux Salins Center,0.6,0.045
+Fringilla coelebs,Vieux Salins Center,0.7,0.06
+Fringilla coelebs,Vieux Salins Center,0.8,0.084
+Fringilla coelebs,Vieux Salins Center,0.9,0.14100000000000001
+Fringilla coelebs,Vieux Salins East,0.4,0.013000000000000001
+Fringilla coelebs,Vieux Salins East,0.5,0.013000000000000001
+Fringilla coelebs,Vieux Salins East,0.6,0.014
+Fringilla coelebs,Vieux Salins East,0.7,0.014
+Fringilla coelebs,Vieux Salins East,0.8,0.014
+Fringilla coelebs,Vieux Salins East,0.9,0.014
+Fringilla coelebs,Vieux Salins West,0.4,0.017
+Fringilla coelebs,Vieux Salins West,0.5,0.021
+Fringilla coelebs,Vieux Salins West,0.6,0.026000000000000002
+Fringilla coelebs,Vieux Salins West,0.7,0.034
+Fringilla coelebs,Vieux Salins West,0.8,0.045
+Fringilla coelebs,Vieux Salins West,0.9,0.07
+Fringilla coelebs,Waterleidingplas D3,0.4,0.01
+Fringilla coelebs,Waterleidingplas D3,0.5,0.014
+Fringilla coelebs,Waterleidingplas D3,0.6,0.02
+Fringilla coelebs,Waterleidingplas D3,0.7,0.03
+Fringilla coelebs,Waterleidingplas D3,0.8,0.049
+Fringilla coelebs,Waterleidingplas D3,0.9,0.105
+Fringilla coelebs,Waterleidingplas D1,0.4,0.037
+Fringilla coelebs,Waterleidingplas D1,0.5,0.046
+Fringilla coelebs,Waterleidingplas D1,0.6,0.057
+Fringilla coelebs,Waterleidingplas D1,0.7,0.073
+Fringilla coelebs,Waterleidingplas D1,0.8,0.097
+Fringilla coelebs,Waterleidingplas D1,0.9,0.151
+Fringilla coelebs,van Limburg Stirumvallei X14,0.4,0.032
+Fringilla coelebs,van Limburg Stirumvallei X14,0.5,0.042
+Fringilla coelebs,van Limburg Stirumvallei X14,0.6,0.057
+Fringilla coelebs,van Limburg Stirumvallei X14,0.7,0.077
+Fringilla coelebs,van Limburg Stirumvallei X14,0.8,0.114
+Fringilla coelebs,van Limburg Stirumvallei X14,0.9,0.203
+Fringilla coelebs,Zeeveld Nord X1,0.4,0.109
+Fringilla coelebs,Zeeveld Nord X1,0.5,0.114
+Fringilla coelebs,Zeeveld Nord X1,0.6,0.11800000000000001
+Fringilla coelebs,Zeeveld Nord X1,0.7,0.124
+Fringilla coelebs,Zeeveld Nord X1,0.8,0.13
+Fringilla coelebs,Zeeveld Nord X1,0.9,0.14100000000000001
+Fringilla coelebs,Zeeveld Zuid X5,0.4,0.037
+Fringilla coelebs,Zeeveld Zuid X5,0.5,0.049
+Fringilla coelebs,Zeeveld Zuid X5,0.6,0.064
+Fringilla coelebs,Zeeveld Zuid X5,0.7,0.085
+Fringilla coelebs,Zeeveld Zuid X5,0.8,0.122
+Fringilla coelebs,Zeeveld Zuid X5,0.9,0.209
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X2,0.4,0.003
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X2,0.5,0.005
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X2,0.6,0.008
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X2,0.7,0.012
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X2,0.8,0.023
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X2,0.9,0.058
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X3,0.4,0.016
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X3,0.5,0.018000000000000002
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X3,0.6,0.02
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X3,0.7,0.022
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X3,0.8,0.026000000000000002
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X3,0.9,0.033
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X1,0.4,0.001
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X1,0.5,0.002
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X1,0.6,0.003
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X1,0.7,0.004
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X1,0.8,0.007
+Fringilla coelebs,Noordoostelijk van Schaarsbergen X1,0.9,0.018000000000000002
+Regulus regulus,Global,0.4,0.177
+Regulus regulus,Global,0.5,0.224
+Regulus regulus,Global,0.6,0.28300000000000003
+Regulus regulus,Global,0.7,0.365
+Regulus regulus,Global,0.8,0.499
+Regulus regulus,Global,0.9,0.796
+Regulus regulus,Mas de Melons,0.4,0.34800000000000003
+Regulus regulus,Mas de Melons,0.5,0.44
+Regulus regulus,Mas de Melons,0.6,0.556
+Regulus regulus,Mas de Melons,0.7,0.717
+Regulus regulus,Mas de Melons,0.8,0.978
+Regulus regulus,Mas de Melons,0.9,1.0
+Regulus regulus,Delta del Ebre,0.4,0.648
+Regulus regulus,Delta del Ebre,0.5,0.6950000000000001
+Regulus regulus,Delta del Ebre,0.6,0.745
+Regulus regulus,Delta del Ebre,0.7,0.803
+Regulus regulus,Delta del Ebre,0.8,0.881
+Regulus regulus,Delta del Ebre,0.9,1.0
+Regulus regulus,Osona,0.4,0.299
+Regulus regulus,Osona,0.5,0.331
+Regulus regulus,Osona,0.6,0.366
+Regulus regulus,Osona,0.7,0.40800000000000003
+Regulus regulus,Osona,0.8,0.466
+Regulus regulus,Osona,0.9,0.5700000000000001
+Regulus regulus,Cap Lardier,0.4,0.153
+Regulus regulus,Cap Lardier,0.5,0.188
+Regulus regulus,Cap Lardier,0.6,0.233
+Regulus regulus,Cap Lardier,0.7,0.293
+Regulus regulus,Cap Lardier,0.8,0.387
+Regulus regulus,Cap Lardier,0.9,0.59
+Regulus regulus,Vieux Salins,0.4,0.229
+Regulus regulus,Vieux Salins,0.5,0.273
+Regulus regulus,Vieux Salins,0.6,0.326
+Regulus regulus,Vieux Salins,0.7,0.395
+Regulus regulus,Vieux Salins,0.8,0.5
+Regulus regulus,Vieux Salins,0.9,0.713
+Regulus regulus,Loenderveen,0.4,0.217
+Regulus regulus,Loenderveen,0.5,0.257
+Regulus regulus,Loenderveen,0.6,0.304
+Regulus regulus,Loenderveen,0.7,0.366
+Regulus regulus,Loenderveen,0.8,0.458
+Regulus regulus,Loenderveen,0.9,0.642
+Regulus regulus,Amsterdamse Waterleidingduinen,0.4,0.082
+Regulus regulus,Amsterdamse Waterleidingduinen,0.5,0.099
+Regulus regulus,Amsterdamse Waterleidingduinen,0.6,0.12
+Regulus regulus,Amsterdamse Waterleidingduinen,0.7,0.147
+Regulus regulus,Amsterdamse Waterleidingduinen,0.8,0.189
+Regulus regulus,Amsterdamse Waterleidingduinen,0.9,0.275
+Regulus regulus,Hoge Veluwe,0.4,0.105
+Regulus regulus,Hoge Veluwe,0.5,0.132
+Regulus regulus,Hoge Veluwe,0.6,0.166
+Regulus regulus,Hoge Veluwe,0.7,0.213
+Regulus regulus,Hoge Veluwe,0.8,0.28800000000000003
+Regulus regulus,Hoge Veluwe,0.9,0.455
+Regulus regulus,Vall de la cisterna,0.4,0.245
+Regulus regulus,Vall de la cisterna,0.5,0.309
+Regulus regulus,Vall de la cisterna,0.6,0.389
+Regulus regulus,Vall de la cisterna,0.7,0.501
+Regulus regulus,Vall de la cisterna,0.8,0.682
+Regulus regulus,Vall de la cisterna,0.9,1.0
+Regulus regulus,Canal Vell,0.4,0.648
+Regulus regulus,Canal Vell,0.5,0.6950000000000001
+Regulus regulus,Canal Vell,0.6,0.745
+Regulus regulus,Canal Vell,0.7,0.803
+Regulus regulus,Canal Vell,0.8,0.881
+Regulus regulus,Canal Vell,0.9,1.0
+Regulus regulus,Collell,0.4,0.299
+Regulus regulus,Collell,0.5,0.331
+Regulus regulus,Collell,0.6,0.366
+Regulus regulus,Collell,0.7,0.40800000000000003
+Regulus regulus,Collell,0.8,0.466
+Regulus regulus,Collell,0.9,0.5700000000000001
+Regulus regulus,Prairies,0.4,0.214
+Regulus regulus,Prairies,0.5,0.266
+Regulus regulus,Prairies,0.6,0.329
+Regulus regulus,Prairies,0.7,0.41600000000000004
+Regulus regulus,Prairies,0.8,0.554
+Regulus regulus,Prairies,0.9,0.851
+Regulus regulus,Octopus,0.4,0.111
+Regulus regulus,Octopus,0.5,0.14200000000000002
+Regulus regulus,Octopus,0.6,0.181
+Regulus regulus,Octopus,0.7,0.23700000000000002
+Regulus regulus,Octopus,0.8,0.329
+Regulus regulus,Octopus,0.9,0.538
+Regulus regulus,Gache,0.4,0.159
+Regulus regulus,Gache,0.5,0.183
+Regulus regulus,Gache,0.6,0.211
+Regulus regulus,Gache,0.7,0.247
+Regulus regulus,Gache,0.8,0.298
+Regulus regulus,Gache,0.9,0.397
+Regulus regulus,Vieux Salins Center,0.4,0.331
+Regulus regulus,Vieux Salins Center,0.5,0.364
+Regulus regulus,Vieux Salins Center,0.6,0.401
+Regulus regulus,Vieux Salins Center,0.7,0.446
+Regulus regulus,Vieux Salins Center,0.8,0.506
+Regulus regulus,Vieux Salins Center,0.9,0.614
+Regulus regulus,Vieux Salins East,0.4,0.097
+Regulus regulus,Vieux Salins East,0.5,0.133
+Regulus regulus,Vieux Salins East,0.6,0.182
+Regulus regulus,Vieux Salins East,0.7,0.255
+Regulus regulus,Vieux Salins East,0.8,0.387
+Regulus regulus,Vieux Salins East,0.9,0.723
+Regulus regulus,Vieux Salins West,0.4,0.293
+Regulus regulus,Vieux Salins West,0.5,0.336
+Regulus regulus,Vieux Salins West,0.6,0.386
+Regulus regulus,Vieux Salins West,0.7,0.449
+Regulus regulus,Vieux Salins West,0.8,0.54
+Regulus regulus,Vieux Salins West,0.9,0.713
+Regulus regulus,Waterleidingplas D3,0.4,0.35000000000000003
+Regulus regulus,Waterleidingplas D3,0.5,0.41100000000000003
+Regulus regulus,Waterleidingplas D3,0.6,0.483
+Regulus regulus,Waterleidingplas D3,0.7,0.5750000000000001
+Regulus regulus,Waterleidingplas D3,0.8,0.712
+Regulus regulus,Waterleidingplas D3,0.9,0.982
+Regulus regulus,Waterleidingplas D2,0.4,0.127
+Regulus regulus,Waterleidingplas D2,0.5,0.15
+Regulus regulus,Waterleidingplas D2,0.6,0.178
+Regulus regulus,Waterleidingplas D2,0.7,0.213
+Regulus regulus,Waterleidingplas D2,0.8,0.267
+Regulus regulus,Waterleidingplas D2,0.9,0.373
+Regulus regulus,Waterleidingplas D1,0.4,0.137
+Regulus regulus,Waterleidingplas D1,0.5,0.156
+Regulus regulus,Waterleidingplas D1,0.6,0.178
+Regulus regulus,Waterleidingplas D1,0.7,0.20600000000000002
+Regulus regulus,Waterleidingplas D1,0.8,0.245
+Regulus regulus,Waterleidingplas D1,0.9,0.32
+Regulus regulus,Zeeveld Nord X1,0.4,0.088
+Regulus regulus,Zeeveld Nord X1,0.5,0.10300000000000001
+Regulus regulus,Zeeveld Nord X1,0.6,0.121
+Regulus regulus,Zeeveld Nord X1,0.7,0.14400000000000002
+Regulus regulus,Zeeveld Nord X1,0.8,0.178
+Regulus regulus,Zeeveld Nord X1,0.9,0.245
+Regulus regulus,Zeeveld Zuid X5,0.4,0.214
+Regulus regulus,Zeeveld Zuid X5,0.5,0.215
+Regulus regulus,Zeeveld Zuid X5,0.6,0.216
+Regulus regulus,Zeeveld Zuid X5,0.7,0.218
+Regulus regulus,Zeeveld Zuid X5,0.8,0.219
+Regulus regulus,Zeeveld Zuid X5,0.9,0.222
+Regulus regulus,Noordoostelijk van Schaarsbergen X2,0.4,0.121
+Regulus regulus,Noordoostelijk van Schaarsbergen X2,0.5,0.152
+Regulus regulus,Noordoostelijk van Schaarsbergen X2,0.6,0.191
+Regulus regulus,Noordoostelijk van Schaarsbergen X2,0.7,0.246
+Regulus regulus,Noordoostelijk van Schaarsbergen X2,0.8,0.335
+Regulus regulus,Noordoostelijk van Schaarsbergen X2,0.9,0.533
+Regulus regulus,Noordoostelijk van Schaarsbergen X3,0.4,0.145
+Regulus regulus,Noordoostelijk van Schaarsbergen X3,0.5,0.163
+Regulus regulus,Noordoostelijk van Schaarsbergen X3,0.6,0.183
+Regulus regulus,Noordoostelijk van Schaarsbergen X3,0.7,0.20700000000000002
+Regulus regulus,Noordoostelijk van Schaarsbergen X3,0.8,0.242
+Regulus regulus,Noordoostelijk van Schaarsbergen X3,0.9,0.306
+Regulus regulus,Noordoostelijk van Schaarsbergen X1,0.4,0.081
+Regulus regulus,Noordoostelijk van Schaarsbergen X1,0.5,0.109
+Regulus regulus,Noordoostelijk van Schaarsbergen X1,0.6,0.148
+Regulus regulus,Noordoostelijk van Schaarsbergen X1,0.7,0.20500000000000002
+Regulus regulus,Noordoostelijk van Schaarsbergen X1,0.8,0.306
+Regulus regulus,Noordoostelijk van Schaarsbergen X1,0.9,0.559
+Prunella modularis,Global,0.4,0.248
+Prunella modularis,Global,0.5,0.387
+Prunella modularis,Global,0.6,0.604
+Prunella modularis,Global,0.7,0.981
+Prunella modularis,Global,0.8,1.0
+Prunella modularis,Global,0.9,1.0
+Prunella modularis,Mas de Melons,0.4,0.10300000000000001
+Prunella modularis,Mas de Melons,0.5,0.148
+Prunella modularis,Mas de Melons,0.6,0.214
+Prunella modularis,Mas de Melons,0.7,0.319
+Prunella modularis,Mas de Melons,0.8,0.52
+Prunella modularis,Mas de Melons,0.9,1.0
+Prunella modularis,Delta del Ebre,0.4,1.0
+Prunella modularis,Delta del Ebre,0.5,1.0
+Prunella modularis,Delta del Ebre,0.6,1.0
+Prunella modularis,Delta del Ebre,0.7,1.0
+Prunella modularis,Delta del Ebre,0.8,1.0
+Prunella modularis,Delta del Ebre,0.9,1.0
+Prunella modularis,Osona,0.4,0.992
+Prunella modularis,Osona,0.5,1.0
+Prunella modularis,Osona,0.6,1.0
+Prunella modularis,Osona,0.7,1.0
+Prunella modularis,Osona,0.8,1.0
+Prunella modularis,Osona,0.9,1.0
+Prunella modularis,Cap Lardier,0.4,0.031
+Prunella modularis,Cap Lardier,0.5,0.042
+Prunella modularis,Cap Lardier,0.6,0.058
+Prunella modularis,Cap Lardier,0.7,0.082
+Prunella modularis,Cap Lardier,0.8,0.124
+Prunella modularis,Cap Lardier,0.9,0.234
+Prunella modularis,Vieux Salins,0.4,1.0
+Prunella modularis,Vieux Salins,0.5,1.0
+Prunella modularis,Vieux Salins,0.6,1.0
+Prunella modularis,Vieux Salins,0.7,1.0
+Prunella modularis,Vieux Salins,0.8,1.0
+Prunella modularis,Vieux Salins,0.9,1.0
+Prunella modularis,Loenderveen,0.4,0.791
+Prunella modularis,Loenderveen,0.5,0.899
+Prunella modularis,Loenderveen,0.6,1.0
+Prunella modularis,Loenderveen,0.7,1.0
+Prunella modularis,Loenderveen,0.8,1.0
+Prunella modularis,Loenderveen,0.9,1.0
+Prunella modularis,Amsterdamse Waterleidingduinen,0.4,0.046
+Prunella modularis,Amsterdamse Waterleidingduinen,0.5,0.062
+Prunella modularis,Amsterdamse Waterleidingduinen,0.6,0.085
+Prunella modularis,Amsterdamse Waterleidingduinen,0.7,0.12
+Prunella modularis,Amsterdamse Waterleidingduinen,0.8,0.183
+Prunella modularis,Amsterdamse Waterleidingduinen,0.9,0.34400000000000003
+Prunella modularis,Hoge Veluwe,0.4,0.518
+Prunella modularis,Hoge Veluwe,0.5,0.608
+Prunella modularis,Hoge Veluwe,0.6,0.714
+Prunella modularis,Hoge Veluwe,0.7,0.851
+Prunella modularis,Hoge Veluwe,0.8,1.0
+Prunella modularis,Hoge Veluwe,0.9,1.0
+Prunella modularis,Varanger,0.4,0.093
+Prunella modularis,Varanger,0.5,0.116
+Prunella modularis,Varanger,0.6,0.146
+Prunella modularis,Varanger,0.7,0.187
+Prunella modularis,Varanger,0.8,0.252
+Prunella modularis,Varanger,0.9,0.396
+Prunella modularis,Pasvik,0.4,0.339
+Prunella modularis,Pasvik,0.5,0.379
+Prunella modularis,Pasvik,0.6,0.424
+Prunella modularis,Pasvik,0.7,0.48
+Prunella modularis,Pasvik,0.8,0.558
+Prunella modularis,Pasvik,0.9,0.6990000000000001
+Prunella modularis,Vall de la cisterna,0.4,0.034
+Prunella modularis,Vall de la cisterna,0.5,0.047
+Prunella modularis,Vall de la cisterna,0.6,0.064
+Prunella modularis,Vall de la cisterna,0.7,0.09
+Prunella modularis,Vall de la cisterna,0.8,0.136
+Prunella modularis,Vall de la cisterna,0.9,0.253
+Prunella modularis,La estrella,0.4,0.163
+Prunella modularis,La estrella,0.5,0.222
+Prunella modularis,La estrella,0.6,0.303
+Prunella modularis,La estrella,0.7,0.424
+Prunella modularis,La estrella,0.8,0.64
+Prunella modularis,La estrella,0.9,1.0
+Prunella modularis,Roquisa,0.4,0.386
+Prunella modularis,Roquisa,0.5,0.487
+Prunella modularis,Roquisa,0.6,0.616
+Prunella modularis,Roquisa,0.7,0.795
+Prunella modularis,Roquisa,0.8,1.0
+Prunella modularis,Roquisa,0.9,1.0
+Prunella modularis,La tancada,0.4,1.0
+Prunella modularis,La tancada,0.5,1.0
+Prunella modularis,La tancada,0.6,1.0
+Prunella modularis,La tancada,0.7,1.0
+Prunella modularis,La tancada,0.8,1.0
+Prunella modularis,La tancada,0.9,1.0
+Prunella modularis,Collell,0.4,0.561
+Prunella modularis,Collell,0.5,0.661
+Prunella modularis,Collell,0.6,0.778
+Prunella modularis,Collell,0.7,0.931
+Prunella modularis,Collell,0.8,1.0
+Prunella modularis,Collell,0.9,1.0
+Prunella modularis,Pasvik,0.4,1.0
+Prunella modularis,Pasvik,0.5,1.0
+Prunella modularis,Pasvik,0.6,1.0
+Prunella modularis,Pasvik,0.7,1.0
+Prunella modularis,Pasvik,0.8,1.0
+Prunella modularis,Pasvik,0.9,1.0
+Prunella modularis,Prairies,0.4,0.043000000000000003
+Prunella modularis,Prairies,0.5,0.058
+Prunella modularis,Prairies,0.6,0.079
+Prunella modularis,Prairies,0.7,0.109
+Prunella modularis,Prairies,0.8,0.162
+Prunella modularis,Prairies,0.9,0.296
+Prunella modularis,Octopus,0.4,0.049
+Prunella modularis,Octopus,0.5,0.066
+Prunella modularis,Octopus,0.6,0.09
+Prunella modularis,Octopus,0.7,0.126
+Prunella modularis,Octopus,0.8,0.19
+Prunella modularis,Octopus,0.9,0.353
+Prunella modularis,Gache,0.4,0.014
+Prunella modularis,Gache,0.5,0.015
+Prunella modularis,Gache,0.6,0.016
+Prunella modularis,Gache,0.7,0.018000000000000002
+Prunella modularis,Gache,0.8,0.02
+Prunella modularis,Gache,0.9,0.023
+Prunella modularis,Vieux Salins Center,0.4,1.0
+Prunella modularis,Vieux Salins Center,0.5,1.0
+Prunella modularis,Vieux Salins Center,0.6,1.0
+Prunella modularis,Vieux Salins Center,0.7,1.0
+Prunella modularis,Vieux Salins Center,0.8,1.0
+Prunella modularis,Vieux Salins Center,0.9,1.0
+Prunella modularis,Vieux Salins East,0.4,0.5760000000000001
+Prunella modularis,Vieux Salins East,0.5,0.718
+Prunella modularis,Vieux Salins East,0.6,0.896
+Prunella modularis,Vieux Salins East,0.7,1.0
+Prunella modularis,Vieux Salins East,0.8,1.0
+Prunella modularis,Vieux Salins East,0.9,1.0
+Prunella modularis,Vieux Salins West,0.4,0.904
+Prunella modularis,Vieux Salins West,0.5,1.0
+Prunella modularis,Vieux Salins West,0.6,1.0
+Prunella modularis,Vieux Salins West,0.7,1.0
+Prunella modularis,Vieux Salins West,0.8,1.0
+Prunella modularis,Vieux Salins West,0.9,1.0
+Prunella modularis,Waterleidingplas D3,0.4,0.648
+Prunella modularis,Waterleidingplas D3,0.5,0.727
+Prunella modularis,Waterleidingplas D3,0.6,0.8160000000000001
+Prunella modularis,Waterleidingplas D3,0.7,0.925
+Prunella modularis,Waterleidingplas D3,0.8,1.0
+Prunella modularis,Waterleidingplas D3,0.9,1.0
+Prunella modularis,Waterleidingplas D2,0.4,1.0
+Prunella modularis,Waterleidingplas D2,0.5,1.0
+Prunella modularis,Waterleidingplas D2,0.6,1.0
+Prunella modularis,Waterleidingplas D2,0.7,1.0
+Prunella modularis,Waterleidingplas D2,0.8,1.0
+Prunella modularis,Waterleidingplas D2,0.9,1.0
+Prunella modularis,Waterleidingplas D1,0.4,0.619
+Prunella modularis,Waterleidingplas D1,0.5,0.678
+Prunella modularis,Waterleidingplas D1,0.6,0.743
+Prunella modularis,Waterleidingplas D1,0.7,0.8210000000000001
+Prunella modularis,Waterleidingplas D1,0.8,0.926
+Prunella modularis,Waterleidingplas D1,0.9,1.0
+Prunella modularis,van Limburg Stirumvallei X14,0.4,0.045
+Prunella modularis,van Limburg Stirumvallei X14,0.5,0.062
+Prunella modularis,van Limburg Stirumvallei X14,0.6,0.08700000000000001
+Prunella modularis,van Limburg Stirumvallei X14,0.7,0.126
+Prunella modularis,van Limburg Stirumvallei X14,0.8,0.197
+Prunella modularis,van Limburg Stirumvallei X14,0.9,0.388
+Prunella modularis,Zeeveld Nord X1,0.4,0.039
+Prunella modularis,Zeeveld Nord X1,0.5,0.048
+Prunella modularis,Zeeveld Nord X1,0.6,0.058
+Prunella modularis,Zeeveld Nord X1,0.7,0.073
+Prunella modularis,Zeeveld Nord X1,0.8,0.095
+Prunella modularis,Zeeveld Nord X1,0.9,0.14200000000000002
+Prunella modularis,Zeeveld Zuid X5,0.4,0.039
+Prunella modularis,Zeeveld Zuid X5,0.5,0.051000000000000004
+Prunella modularis,Zeeveld Zuid X5,0.6,0.068
+Prunella modularis,Zeeveld Zuid X5,0.7,0.093
+Prunella modularis,Zeeveld Zuid X5,0.8,0.135
+Prunella modularis,Zeeveld Zuid X5,0.9,0.23700000000000002
+Prunella modularis,Noordoostelijk van Schaarsbergen X2,0.4,0.8150000000000001
+Prunella modularis,Noordoostelijk van Schaarsbergen X2,0.5,0.936
+Prunella modularis,Noordoostelijk van Schaarsbergen X2,0.6,1.0
+Prunella modularis,Noordoostelijk van Schaarsbergen X2,0.7,1.0
+Prunella modularis,Noordoostelijk van Schaarsbergen X2,0.8,1.0
+Prunella modularis,Noordoostelijk van Schaarsbergen X2,0.9,1.0
+Prunella modularis,Noordoostelijk van Schaarsbergen X3,0.4,0.308
+Prunella modularis,Noordoostelijk van Schaarsbergen X3,0.5,0.365
+Prunella modularis,Noordoostelijk van Schaarsbergen X3,0.6,0.432
+Prunella modularis,Noordoostelijk van Schaarsbergen X3,0.7,0.52
+Prunella modularis,Noordoostelijk van Schaarsbergen X3,0.8,0.651
+Prunella modularis,Noordoostelijk van Schaarsbergen X3,0.9,0.913
+Prunella modularis,Noordoostelijk van Schaarsbergen X1,0.4,0.5680000000000001
+Prunella modularis,Noordoostelijk van Schaarsbergen X1,0.5,0.623
+Prunella modularis,Noordoostelijk van Schaarsbergen X1,0.6,0.682
+Prunella modularis,Noordoostelijk van Schaarsbergen X1,0.7,0.754
+Prunella modularis,Noordoostelijk van Schaarsbergen X1,0.8,0.851
+Prunella modularis,Noordoostelijk van Schaarsbergen X1,0.9,1.0
+Prunella modularis,Jakobselv river,0.4,0.031
+Prunella modularis,Jakobselv river,0.5,0.038
+Prunella modularis,Jakobselv river,0.6,0.048
+Prunella modularis,Jakobselv river,0.7,0.061
+Prunella modularis,Jakobselv river,0.8,0.082
+Prunella modularis,Jakobselv river,0.9,0.128
+Prunella modularis,Jakobselv skispor,0.4,0.234
+Prunella modularis,Jakobselv skispor,0.5,0.264
+Prunella modularis,Jakobselv skispor,0.6,0.297
+Prunella modularis,Jakobselv skispor,0.7,0.338
+Prunella modularis,Jakobselv skispor,0.8,0.395
+Prunella modularis,Jakobselv skispor,0.9,0.501
+Prunella modularis,Skoytnes,0.4,0.339
+Prunella modularis,Skoytnes,0.5,0.379
+Prunella modularis,Skoytnes,0.6,0.424
+Prunella modularis,Skoytnes,0.7,0.48
+Prunella modularis,Skoytnes,0.8,0.558
+Prunella modularis,Skoytnes,0.9,0.6990000000000001
+Motacilla alba,Global,0.4,0.185
+Motacilla alba,Global,0.5,0.234
+Motacilla alba,Global,0.6,0.295
+Motacilla alba,Global,0.7,0.381
+Motacilla alba,Global,0.8,0.52
+Motacilla alba,Global,0.9,0.8290000000000001
+Motacilla alba,Mas de Melons,0.4,0.41000000000000003
+Motacilla alba,Mas de Melons,0.5,0.548
+Motacilla alba,Mas de Melons,0.6,0.732
+Motacilla alba,Mas de Melons,0.7,1.0
+Motacilla alba,Mas de Melons,0.8,1.0
+Motacilla alba,Mas de Melons,0.9,1.0
+Motacilla alba,Delta del Ebre,0.4,0.164
+Motacilla alba,Delta del Ebre,0.5,0.197
+Motacilla alba,Delta del Ebre,0.6,0.23700000000000002
+Motacilla alba,Delta del Ebre,0.7,0.29
+Motacilla alba,Delta del Ebre,0.8,0.371
+Motacilla alba,Delta del Ebre,0.9,0.538
+Motacilla alba,Osona,0.4,0.12
+Motacilla alba,Osona,0.5,0.149
+Motacilla alba,Osona,0.6,0.185
+Motacilla alba,Osona,0.7,0.23500000000000001
+Motacilla alba,Osona,0.8,0.313
+Motacilla alba,Osona,0.9,0.485
+Motacilla alba,Vieux Salins,0.4,0.168
+Motacilla alba,Vieux Salins,0.5,0.21
+Motacilla alba,Vieux Salins,0.6,0.263
+Motacilla alba,Vieux Salins,0.7,0.337
+Motacilla alba,Vieux Salins,0.8,0.455
+Motacilla alba,Vieux Salins,0.9,0.715
+Motacilla alba,Loenderveen,0.4,0.201
+Motacilla alba,Loenderveen,0.5,0.258
+Motacilla alba,Loenderveen,0.6,0.332
+Motacilla alba,Loenderveen,0.7,0.436
+Motacilla alba,Loenderveen,0.8,0.607
+Motacilla alba,Loenderveen,0.9,1.0
+Motacilla alba,Amsterdamse Waterleidingduinen,0.4,0.252
+Motacilla alba,Amsterdamse Waterleidingduinen,0.5,0.293
+Motacilla alba,Amsterdamse Waterleidingduinen,0.6,0.341
+Motacilla alba,Amsterdamse Waterleidingduinen,0.7,0.401
+Motacilla alba,Amsterdamse Waterleidingduinen,0.8,0.49
+Motacilla alba,Amsterdamse Waterleidingduinen,0.9,0.662
+Motacilla alba,Varanger,0.4,0.127
+Motacilla alba,Varanger,0.5,0.15
+Motacilla alba,Varanger,0.6,0.177
+Motacilla alba,Varanger,0.7,0.213
+Motacilla alba,Varanger,0.8,0.265
+Motacilla alba,Varanger,0.9,0.37
+Motacilla alba,Vall de la cisterna,0.4,0.8180000000000001
+Motacilla alba,Vall de la cisterna,0.5,0.878
+Motacilla alba,Vall de la cisterna,0.6,0.9430000000000001
+Motacilla alba,Vall de la cisterna,0.7,1.0
+Motacilla alba,Vall de la cisterna,0.8,1.0
+Motacilla alba,Vall de la cisterna,0.9,1.0
+Motacilla alba,La estrella,0.4,0.888
+Motacilla alba,La estrella,0.5,1.0
+Motacilla alba,La estrella,0.6,1.0
+Motacilla alba,La estrella,0.7,1.0
+Motacilla alba,La estrella,0.8,1.0
+Motacilla alba,La estrella,0.9,1.0
+Motacilla alba,Roquisa,0.4,0.089
+Motacilla alba,Roquisa,0.5,0.109
+Motacilla alba,Roquisa,0.6,0.133
+Motacilla alba,Roquisa,0.7,0.167
+Motacilla alba,Roquisa,0.8,0.219
+Motacilla alba,Roquisa,0.9,0.33
+Motacilla alba,Canal Vell,0.4,0.108
+Motacilla alba,Canal Vell,0.5,0.124
+Motacilla alba,Canal Vell,0.6,0.14200000000000002
+Motacilla alba,Canal Vell,0.7,0.166
+Motacilla alba,Canal Vell,0.8,0.199
+Motacilla alba,Canal Vell,0.9,0.262
+Motacilla alba,Buda,0.4,0.257
+Motacilla alba,Buda,0.5,0.302
+Motacilla alba,Buda,0.6,0.355
+Motacilla alba,Buda,0.7,0.423
+Motacilla alba,Buda,0.8,0.525
+Motacilla alba,Buda,0.9,0.725
+Motacilla alba,La tancada,0.4,0.155
+Motacilla alba,La tancada,0.5,0.176
+Motacilla alba,La tancada,0.6,0.2
+Motacilla alba,La tancada,0.7,0.231
+Motacilla alba,La tancada,0.8,0.274
+Motacilla alba,La tancada,0.9,0.355
+Motacilla alba,Colomer,0.4,0.096
+Motacilla alba,Colomer,0.5,0.11900000000000001
+Motacilla alba,Colomer,0.6,0.147
+Motacilla alba,Colomer,0.7,0.186
+Motacilla alba,Colomer,0.8,0.246
+Motacilla alba,Colomer,0.9,0.377
+Motacilla alba,Collell,0.4,0.107
+Motacilla alba,Collell,0.5,0.134
+Motacilla alba,Collell,0.6,0.166
+Motacilla alba,Collell,0.7,0.211
+Motacilla alba,Collell,0.8,0.28300000000000003
+Motacilla alba,Collell,0.9,0.439
+Motacilla alba,Can Talaia,0.4,0.179
+Motacilla alba,Can Talaia,0.5,0.217
+Motacilla alba,Can Talaia,0.6,0.262
+Motacilla alba,Can Talaia,0.7,0.323
+Motacilla alba,Can Talaia,0.8,0.41600000000000004
+Motacilla alba,Can Talaia,0.9,0.61
+Motacilla alba,Vieux Salins Center,0.4,0.146
+Motacilla alba,Vieux Salins Center,0.5,0.177
+Motacilla alba,Vieux Salins Center,0.6,0.215
+Motacilla alba,Vieux Salins Center,0.7,0.266
+Motacilla alba,Vieux Salins Center,0.8,0.34400000000000003
+Motacilla alba,Vieux Salins Center,0.9,0.508
+Motacilla alba,Vieux Salins East,0.4,0.309
+Motacilla alba,Vieux Salins East,0.5,0.353
+Motacilla alba,Vieux Salins East,0.6,0.402
+Motacilla alba,Vieux Salins East,0.7,0.464
+Motacilla alba,Vieux Salins East,0.8,0.552
+Motacilla alba,Vieux Salins East,0.9,0.718
+Motacilla alba,Vieux Salins West,0.4,0.096
+Motacilla alba,Vieux Salins West,0.5,0.134
+Motacilla alba,Vieux Salins West,0.6,0.188
+Motacilla alba,Vieux Salins West,0.7,0.27
+Motacilla alba,Vieux Salins West,0.8,0.422
+Motacilla alba,Vieux Salins West,0.9,0.8270000000000001
+Motacilla alba,Waterleidingplas D3,0.4,0.266
+Motacilla alba,Waterleidingplas D3,0.5,0.321
+Motacilla alba,Waterleidingplas D3,0.6,0.387
+Motacilla alba,Waterleidingplas D3,0.7,0.47600000000000003
+Motacilla alba,Waterleidingplas D3,0.8,0.612
+Motacilla alba,Waterleidingplas D3,0.9,0.893
+Motacilla alba,Waterleidingplas D2,0.4,0.448
+Motacilla alba,Waterleidingplas D2,0.5,0.524
+Motacilla alba,Waterleidingplas D2,0.6,0.613
+Motacilla alba,Waterleidingplas D2,0.7,0.727
+Motacilla alba,Waterleidingplas D2,0.8,0.896
+Motacilla alba,Waterleidingplas D2,0.9,1.0
+Motacilla alba,Waterleidingplas D1,0.4,0.17300000000000001
+Motacilla alba,Waterleidingplas D1,0.5,0.214
+Motacilla alba,Waterleidingplas D1,0.6,0.265
+Motacilla alba,Waterleidingplas D1,0.7,0.335
+Motacilla alba,Waterleidingplas D1,0.8,0.446
+Motacilla alba,Waterleidingplas D1,0.9,0.685
+Motacilla alba,van Limburg Stirumvallei X14,0.4,0.319
+Motacilla alba,van Limburg Stirumvallei X14,0.5,0.366
+Motacilla alba,van Limburg Stirumvallei X14,0.6,0.42
+Motacilla alba,van Limburg Stirumvallei X14,0.7,0.487
+Motacilla alba,van Limburg Stirumvallei X14,0.8,0.584
+Motacilla alba,van Limburg Stirumvallei X14,0.9,0.768
+Motacilla alba,Zeeveld Nord X1,0.4,0.23700000000000002
+Motacilla alba,Zeeveld Nord X1,0.5,0.276
+Motacilla alba,Zeeveld Nord X1,0.6,0.322
+Motacilla alba,Zeeveld Nord X1,0.7,0.38
+Motacilla alba,Zeeveld Nord X1,0.8,0.466
+Motacilla alba,Zeeveld Nord X1,0.9,0.633
+Motacilla alba,Zeeveld Zuid X5,0.4,0.252
+Motacilla alba,Zeeveld Zuid X5,0.5,0.28300000000000003
+Motacilla alba,Zeeveld Zuid X5,0.6,0.317
+Motacilla alba,Zeeveld Zuid X5,0.7,0.358
+Motacilla alba,Zeeveld Zuid X5,0.8,0.417
+Motacilla alba,Zeeveld Zuid X5,0.9,0.523
+Motacilla alba,Jakobselv river,0.4,0.091
+Motacilla alba,Jakobselv river,0.5,0.113
+Motacilla alba,Jakobselv river,0.6,0.14
+Motacilla alba,Jakobselv river,0.7,0.177
+Motacilla alba,Jakobselv river,0.8,0.23700000000000002
+Motacilla alba,Jakobselv river,0.9,0.366
+Motacilla alba,Varangerbotn naturreservat,0.4,0.16
+Motacilla alba,Varangerbotn naturreservat,0.5,0.181
+Motacilla alba,Varangerbotn naturreservat,0.6,0.20600000000000002
+Motacilla alba,Varangerbotn naturreservat,0.7,0.23700000000000002
+Motacilla alba,Varangerbotn naturreservat,0.8,0.281
+Motacilla alba,Varangerbotn naturreservat,0.9,0.363

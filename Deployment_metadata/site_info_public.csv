@@ -1,0 +1,142 @@
+Country,DeploymentID,Cluster,Site,deploymentBeginDate,deploymentBeginTime,deploymentEndDate,deploymentEndTime,Latitude,Longitude,DeviceID,Microphone_height,Microphone_direction,Habitat
+Spain,20250320_ES_5_55dc62ae,AiguamollsEmporda,Mata,20/03/2025,10:29:00,,,42.211,3.098,55dc62ae,140,South-East,Wetland
+Spain,20250320_ES_6_2d00da80,AiguamollsEmporda,Cortalet,20/03/2025,11:47:00,16/05/2025,0:00:00,42.225,3.096,2d00da80,100,South,Wetland
+Spain,20250320_ES_7_1c1dcfe8,AiguamollsEmporda,Rogera,20/03/2025,14:20:00,,,42.219,3.113,1c1dcfe8,120,North,Wetland
+Spain,20250320_ES_8_613266b,AiguamollsEmporda,Palau ,20/03/2025,16:53:00,,,42.276,3.125,613266b,120,North-East,Wetland
+Spain,20250516_ES_6_4035de5,AiguamollsEmporda,Cortalet,16/05/2025,0:00:00,,,42.225,3.096,4035de5,100,South,Wetland
+Netherlands,20250130_NL_1_8f06b854,Amsterdamse Waterleidingduinen,van Limburg Stirumvallei X14,30/01/2025,11:31:00,,,52.307,4.488,8f06b854,100,East,Scrubland
+Netherlands,20250130_NL_2_6174ecbe,Amsterdamse Waterleidingduinen,Zilkerpad X9,30/01/2025,13:02:00,,,52.323,4.505,6174ecbe,100,East,Scrubland
+Netherlands,20250130_NL_3_de594337,Amsterdamse Waterleidingduinen,Zeeveld Zuid X5,30/01/2025,13:54:00,26/02/2025,8:15:00,52.337,4.509,de594337,100,East,Scrubland
+Netherlands,20250130_NL_4_9a2290fc,Amsterdamse Waterleidingduinen,Zeeveld Nord X1,30/01/2025,15:05:00,,,52.356,4.52,9a2290fc,100,East,Scrubland
+Netherlands,20250226_NL_3_de594337,Amsterdamse Waterleidingduinen,Zeeveld Zuid X5,26/02/2025,8:25:00,,,52.337,4.51,de594337,105,East,Scrubland
+France,20251121_FR_18_940228b4,Calanques,Cap Canaille,21/11/2025,9:15:00,11/12/2025,15:30:00,43.179,5.575,940228b4,300,South,Forest
+France,20251121_FR_19_25ded907,Calanques,Carpiagne,21/11/2025,12:45:00,,,43.245,5.467,25ded907,270,South-East,Forest
+France,20251211_FR_18_c2d07a70,Calanques,Cap Canaille,11/12/2025,15:30:00,,,43.179,5.575,c2d07a70,300,South,Forest
+France,20251212_FR_20_75707515,Calanques,Île du Planier,12/12/2025,10:30:00,,,43.199,5.23,75707515,450,South,Coastal
+France,20251212_FR_21_38742b7,Calanques,Vallon de l'Agneau,12/12/2025,15:30:00,,,43.222,5.35,38742b7,400,South,Forest
+France,20250611_FR_10_e9e2754,Cap Lardier,Prairies,11/6/2025,9:45:00,,,43.18,6.608,e9e2754,200,South,Forest
+France,20250611_FR_12_adf57530,Cap Lardier,Octopus,11/6/2025,12:30:00,,,43.172,6.625,adf57530,200,South-West,Forest
+France,20250611_FR_11_d396add6,Cap Lardier,Gache,11/6/2025,11:00:00,,,43.184,6.614,d396add6,300,West,Forest
+Spain,20250219_ES_1_b5812468,Delta del Ebre,Canal Vell,19/02/2025,9:00:00,,,40.745,0.788,b5812468,100,South,Wetland
+Spain,20250219_ES_2_36308864,Delta del Ebre,Buda,19/02/2025,11:00:00,,,40.704,0.826,36308864,350,East,Wetland
+Spain,20250219_ES_3_8e7fead8,Delta del Ebre,L’alfacada,19/02/2025,12:20:00,11/3/2025,8:30:12,40.683,0.835,8e7fead8,250,South,Wetland
+Spain,20250311_ES_3_8e7fead8,Delta del Ebre,L’alfacada,11/3/2025,9:20:00,,,40.682,0.837,8e7fead8,105,West,Wetland
+Spain,20250311_ES_4_49da8233,Delta del Ebre,La tancada,11/3/2024,11:45:00,,,40.644,0.745,49da8233,108,South,Wetland
+France,20251027_FR_13_f12e34b2,Forêt d'Orient,Grand Orient,27/10/2025,9:15:00,19/01/2026,9:00:00,48.306,4.428,f12e34b2,400,South,Wetland
+France,20251027_FR_14_51e1b245,Forêt d'Orient,Osprey nesting pole,27/10/2025,10:40:00,23/03/2026,10:00:00,48.328,4.441,51e1b245,280,North,Wetland
+France,20260324_FR_14_b1f87be8,Forêt d'Orient,Osprey nesting pole,23/03/2026,10:00:00,,,48.328,4.441,b1f87be8,280,North,Wetland
+France,2026017_FR_15_b82f0734,Forêt d'Orient,Charlieu,7/1/2026,17:00:00,,,48.343,4.451,b82f0734,400,South,Wetland
+France,20260119_FR_16_be719bc8,Forêt d'Orient,Rappel-coeur,19/01/2026,14:00:00,,,48.344,4.498,be719bc8,400,South-East,Wetland
+France,20260119_FR_17_9c83ff07,Forêt d'Orient,Marmoret,19/01/2026,16:00:00,,,48.32,4.405,9c83ff07,300,South-West,Wetland
+France,20260119_FR_13_f12e34b2,Forêt d'Orient,Valois,19/01/2026,18:00:00,,,48.305,4.387,f12e34b2,1200,South-East,Wetland
+Norway,20250228_NO_34_3c94309d,Hamar,Akersvika,28/02/2025,9:45:00,,,60.791,11.143,3c94309d,230,South,Wetland
+Norway,20250225_NO_30_6a306e76,Hamar,Feltstasjon,25/02/2025,18:15:00,,,60.764,11.23,6a306e76,235,North,Grassland
+Norway,20250224_NO_28_3e481576,Hamar,Nokleby,24/02/2025,15:17:00,,,60.691,11.142,3e481576,230,South-West,Forest
+Norway,20250224_NO_26_11d0c4a2,Hamar,Rotlia naturreservat,24/02/2025,11:40:00,,,60.643,11.152,11d0c4a2,300,East,Forest
+Norway,20250224_NO_27_932ef8d5,Hamar,RotliaN,24/02/2025,13:35:00,,,60.654,11.152,932ef8d5,230,North,Forest
+Norway,20250225_NO_29_1920e8d5,Hamar,Valetjerne,25/02/2025,16:20:00,,,60.708,11.22,1920e8d5,250,South,Forest
+Netherlands,20250206_NL_10_30d19c18,Hoge Veluwe,Noordoostelijk van Schaarsbergen X2,6/2/2025,11:23:00,,,52.038,5.843,30d19c18,100,East,Forest
+Netherlands,20250206_NL_11_63c64349,Hoge Veluwe,Noordoostelijk van Schaarsbergen X3,6/2/2025,14:15:00,,,52.042,5.841,63c64349,100,East,Forest
+Netherlands,20250206_NL_9_438d2740,Hoge Veluwe,Noordoostelijk van Schaarsbergen X1,6/2/2025,10:30:00,,,52.037,5.839,438d2740,101,East,Forest
+Norway,20250324_NO_37_5bc534f0,Jaeren,Alvevatnet,24/03/2025,9:50:00,15/01/2026,10:30:00,58.813,5.572,5bc534f0,185,West,Wetland
+Norway,20250324_NO_38_29eb3e1b,Jaeren,Bore,24/03/2025,10:50:00,15/01/2026,11:00:00,58.791,5.557,29eb3e1b,240,South,Grassland
+Norway,20250324_NO_36_c7289269,Jaeren,Grudavatnet,24/03/2025,8:40:00,15/01/2026,12:32:00,58.798,5.633,c7289269,310,West,Wetland
+Norway,20240524_NO_8_1717d9df,Jaeren,Maleneset,24/05/2024,15:50:00,24/03/2025,12:30:00,58.755,5.532,1717d9df,210,South-East,Grassland
+Norway,20250324_NO_8_3e07ce56,Jaeren,Maleneset,24/03/2025,13:30:00,15/01/2026,9:38:00,58.755,5.532,3e07ce56,210,South-East,Grassland
+Norway,20250324_NO_39_941752da,Jaeren,Orre,24/03/2025,15:15:00,15/01/2026,11:40:00,58.744,5.534,941752da,230,West,Grassland
+Norway,20240525_NO_9_fbe52d2c,Jaeren,OrreNHaugen,25/05/2024,8:10:00,24/03/2025,14:00:00,58.738,5.522,fbe52d2c,,,Forest
+Norway,20250226_NO_31_d51cd90c,Lillehammer,Gausa,26/02/2025,9:48:00,,,61.158,10.366,d51cd90c,250,North,Forest
+Norway,20240516_NO_4_d2b4d01e,Lillehammer,Gropmarka1,16/05/2024,9:20:00,27/02/2025,13:00:00,61.152,10.544,d2b4d01e,,,Forest
+Norway,20250227_NO_4_94dc95d8,Lillehammer,Gropmarka1,27/02/2025,13:40:00,,,61.152,10.544,94dc95d8,230,East,Forest
+Norway,20250227_NO_32_20069731,Lillehammer,Gropmarka2N,27/02/2025,17:45:00,,,61.175,10.507,20069731,230,South-East,Wetland
+Norway,20250227_NO_33_2b0e29ef,Lillehammer,Gropmarka2S,27/02/2025,18:50:00,,,61.171,10.505,2b0e29ef,250,North-West,Wetland
+Norway,20240516_NO_5_9b099eff,Lillehammer,Svartevjua,16/05/2024,12:25:00,26/02/2025,12:00:00,61.14,10.394,9b099eff,,,Farmland
+Norway,20250226_NO_5_2e9f4594,Lillehammer,Svartevjua,26/02/2025,12:50:00,,,61.139,10.394,2e9f4594,230,North-West,Forest
+Norway,20250325_NO_41_d88bc03a,Lista,Havnehagen,25/03/2025,17:40:00,23/01/2026,10:36:00,58.108,6.696,d88bc03a,215,East,Forest
+Norway,20240521_NO_6_18bff2d2,Lista,Listafuglestasjon,21/05/2024,15:30:00,25/03/2025,10:00:00,58.11,6.569,18bff2d2,,,Scrubland
+Norway,20250325_NO_6_b91151a3,Lista,Listafuglestasjon,25/03/2025,11:00:00,23/01/2026,11:17:00,58.11,6.569,b91151a3,185,West,Scrubland
+Norway,20240325_NO_42_7e4b3d4f,Lista,Listastrendene,25/03/2025,19:25:00,23/01/2026,12:20:00,58.067,6.804,7e4b3d4f,225,South-East,Scrubland
+Norway,20240522_NO_7_27dd31af,Lista,Slevdalsvannet,22/05/2024,6:20:00,25/03/2025,14:00:00,58.105,6.606,27dd31af,,,Wetland
+Norway,20250325_NO_7_5a6ba752,Lista,Slevdalsvannet,25/03/2025,14:50:00,23/01/2026,11:00:00,58.105,6.606,5a6ba752,170,South,Wetland
+Norway,20250325_NO_40_cdfb50bf,Lista,Steinodden,25/03/2025,12:10:00,23/01/2026,11:34:00,58.114,6.57,cdfb50bf,210,South,Forest
+Netherlands,20250204_NL_5_cfc291d3,Loenderveen,Waterleidingplas D4,4/2/2025,11:13:00,26/02/2025,13:55:00,52.218,5.045,cfc291d3,94,North-West,Wetland
+Netherlands,20250226_NL_5_cfc291d3,Loenderveen,Waterleidingplas D4,26/02/2025,14:11:00,,,52.218,5.045,cfc291d3,96,South,Wetland
+Netherlands,20250204_NL_6_3b425ce9,Loenderveen,Waterleidingplas D3,4/2/2025,12:00:00,26/02/2025,14:28:00,52.217,5.055,3b425ce9,100,South,Wetland
+Netherlands,20250204_NL_7_fb104ba8,Loenderveen,Waterleidingplas D2,4/2/2025,12:35:00,,,52.21,5.05,fb104ba8,102,West,Wetland
+Netherlands,20250204_NL_8_44e6e23b,Loenderveen,Waterleidingplas D1,4/2/2025,13:09:00,26/02/2025,15:00:00,52.203,5.048,44e6e23b,104,South-East,Wetland
+Netherlands,20250226_NL_8_44e6e23b,Loenderveen,Waterleidingplas D1,26/02/2025,15:05:00,,,52.203,5.048,44e6e23b,104,East,Wetland
+Netherlands,20250226_NL_6_3b425ce9,Loenderveen,Waterleidingplas D3,26/02/2025,14:30:00,,,52.217,5.056,3b425ce9,106,South-East,Wetland
+Spain,20240513_ES_14_7a8e9437,Mas de Melons,Vall de la cisterna,13/05/2025,10:00:00,,,41.479,0.71,7a8e9437,100,East,Scrubland
+Spain,20240513_ES_15_502aab6b,Mas de Melons,La estrella,13/05/2025,10:53:00,,,41.501,0.724,502aab6b,100,North-West,Grassland
+Spain,20240513_ES_16_ad15e51b,Mas de Melons,Roquisa,13/05/2025,12:00:00,,,41.504,0.709,ad15e51b,100,South,Scrubland
+Spain,20250701_ES_17_2d00da80,Mas de Melons,Cabana l’Era,1/7/2025,10:50:00,,,41.49,0.709,2d00da80,200,East,Grassland
+Netherlands,20250401_NL_16_9d07fc31,De Onlanden,Onlanden (1),1/4/2025,12:24:00,,,53.176,6.524,9d07fc31,120,North,Wetland
+Netherlands,20250401_NL_17_3a46c646,De Onlanden,Onlanden (2),1/4/2025,13:20:00,19/10/2025,18:05:00,53.181,6.516,3a46c646,132,North-East,Wetland
+Netherlands,20250401_NL_18_6383061a,De Onlanden,Onlanden (3),1/4/2025,15:16:00,27/10/2025,5:40:00,53.175,6.533,6383061a,132,South-West,Wetland
+Netherlands,20250217_NL_12_498873b2,Oostvaardersplassen,Drempel D4,17/02/2025,9:40:00,25/02/2025,11:15:00,52.452,5.359,498873b2,100,North,Wetland
+Netherlands,20250217_NL_13_d593cb78,Oostvaardersplassen,Drempel D3,17/02/2025,10:20:00,25/02/2025,11:25:00,52.461,5.36,d593cb78,102,North,Wetland
+Netherlands,20250217_NL_14_f0dc521c,Oostvaardersplassen,Drempel D2,17/02/2025,12:08:00,25/02/2025,13:10:00,52.466,5.352,f0dc521c,103,North-East,Wetland
+Netherlands,20250225_NL_12_498873b2,Oostvaardersplassen,Drempel D4,25/02/2025,11:20:00,,,52.452,5.359,498873b2,187,North,Wetland
+Netherlands,20250225_NL_15_d7a35b3c,Oostvaardersplassen,Drempel D1,25/02/2025,12:35:00,,,52.474,5.356,d7a35b3c,188,South,Wetland
+Netherlands,20250225_NL_13_d593cb78,Oostvaardersplassen,Drempel D3,25/02/2025,11:34:00,,,52.461,5.36,d593cb78,197,North-East,Wetland
+Netherlands,20250225_NL_14_f0dc521c,Oostvaardersplassen,Drempel D2,25/02/2025,13:15:00,,,52.466,5.352,f0dc521c,199,North-East,Wetland
+Spain,20250411_ES_10_a88572f,Osona,Colomer,11/4/2025,8:51:00,,,41.864,2.247,a88572f,400,North,Farmland
+Spain,20250411_ES_11_91d7198e,Osona,Collell,11/4/2025,9:48:00,,,41.86,2.257,91d7198e,170,South,Farmland
+Spain,20250411_ES_12_c5a44da9,Osona,Can Talaia,11/4/2025,10:31:00,24/10/2025,10:00:00,41.859,2.284,c5a44da9,100,South,Agroforest farmland
+Spain,20250411_ES_13_f1a26bc9,Osona,Vilacís,11/4/2025,11:37:00,,,41.859,2.275,f1a26bc9,450,North,Farmland
+Spain,20251024_ES_12_c5a44da9,Osona,Can Talaia,24/10/2025,10:00:00,,,41.859,2.284,c5a44da9,150,South-East,Agroforest farmland
+Norway,20250508_NO_50_2f22097,Pasvik,Gjokbukta,8/5/2025,8:20:00,,,69.16,29.223,2f22097,235,North,Forest
+Norway,20250506_NO_43_6adeac32,Pasvik,Loken,6/5/2025,12:34:00,,,69.461,30,6adeac32,220,East,Forest
+Norway,20250508_NO_52_6e4b733f,Pasvik,Skogfoss,8/5/2025,12:30:00,,,69.368,29.667,6e4b733f,195,North,Scrubland
+Norway,20250506_NO_44_f1c1b1bb,Pasvik,Skoytnes,6/5/2025,12:35:00,,,69.418,29.965,f1c1b1bb,225,North,Forest
+Norway,20250508_NO_51_a1d0792e,Pasvik,Tjaerebukta,8/5/2025,9:55:00,,,69.189,29.147,a1d0792e,235,South,Scrubland
+France,20250603_FR_9_22858ce8,Porquerolles,Oustaou,3/6/2025,9:00:00,,,42.994,6.22,22858ce8,200,South,Forest
+France,20250603_FR_8_b62a0387,Porquerolles,Lagunes,3/6/2025,12:45:00,13/03/2026,11:00:00,42.989,6.202,b62a0387,260,South,Wetland
+France,20260313_FR_8_996bf89c,Porquerolles,Lagunes,13/03/2026,11:00:00,,,42.989,6.202,996bf89c,260,South,Wetland
+France,20250528_FR_6_cc187286,Port-Cros,Palud,28/05/2025,8:45:00,,,43.012,6.393,cc187286,200,South-West,Coastal
+France,20250528_FR_7_5b05fe12,Port-Cros,Manoir,28/05/2025,10:00:00,26/09/2025,9:00:00,43.006,6.382,5b05fe12,400,South,Coastal
+France,20250926_FR_7_5b05fe12,Port-Cros,Manoir,26/09/2025,10:00:00,,,43.006,6.382,5b05fe12,350,South,Coastal
+France,20250514_FR_4_39645e17,Salins des Pesquiers,Salins des Pesquiers North,14/05/2025,11:30:00,,,43.07,6.135,3.96E+21,100,East,Salins
+France,20250507_FR_5_3331e641,Salins des Pesquiers,Salins des Pesquiers South,7/5/2025,10:30:00,,,43.056,6.141,3331e641,100,East,Salins
+Spain,20240325_ES_9_379e35d4,Solsones,EDAR,25/03/2025,10:00:00,,,41.983,1.528,379e35d4,150,East,Wetland
+Spain,20250130_ES_18_2550e55,Solsones,Castellvell,30/01/2025,0:00:00,,,41.992,1.51,2.55E+58,500,West,Agroforest farmland
+Norway,20240315_NO_1_c27ff1cf,Trondelag_1,Auran,15/03/2024,17:30:00,30/01/2025,17:00:00,63.497,10.787,c27ff1cf,,,Forest
+Norway,20250130_NO_1_eb289bed,Trondelag_1,Auran,30/01/2025,17:45:00,22/12/2025,14:00:00,63.496,10.788,eb289bed,220,West,Forest
+Norway,20260409_NO_53_V3_unknown2,Trondelag_1,Auran,9/4/2026,10:15:00,,,63.496,10.788,V3_unknown2,220,West,Forest
+Norway,20250130_NO_24_4cb16fa2,Trondelag_1,Tautra farm,30/01/2025,10:30:00,22/12/2025,10:00:00,63.567,10.589,4cb16fa2,310,East,Forest
+Norway,20250130_NO_25_179e153c,Trondelag_1,Tautra fugletarn,30/01/2025,14:20:00,22/12/2025,9:00:00,63.573,10.613,179e153c,255,East,Wetland
+Norway,20260409_NO_55_3a6c5dee,Trondelag_1,Tautra_masdammen,9/4/2026,13:00:00,,,63.573,10.61,3a6c5dee,280,North-East,Grassland
+Norway,20260409_NO_54_V3_unknown1,Trondelag_1,Tautra-fugletarn-c,9/4/2026,12:10:00,,,63.575,10.615,V3_unknown1,250,West,Grassland
+Norway,20250123_NO_20_1b36a79e,Trondelag_2,Austraatt,23/01/2025,10:30:00,21/12/2025,10:00:00,63.707,9.716,1b36a79e,214,North,Forest
+Norway,20260413_NO_56_23646e76,Trondelag_2,Austraatt,13/04/2026,11:30:00,,,63.707,9.716,2.36E+80,214,North,Forest
+Norway,20250123_NO_22_dc98ad82,Trondelag_2,GrandefjaeraN,23/01/2025,14:00:00,21/12/2025,12:00:00,63.711,9.54,dc98ad82,222,South-East,Grassland
+Norway,20260413_55_ 36c12906,Trondelag_2,GrandefjaeraN,13/04/2026,9:05:00,,,63.711,9.54,36c12906,222,South-East,Grassland
+Norway,20250123_NO_21_22f9afc5,Trondelag_2,GrandefjaeraS,23/01/2025,11:20:00,21/12/2025,11:00:00,63.667,9.566,22f9afc5,225,South,Scrubland
+Norway,20260413_NO_56_ add20a52,Trondelag_2,GrandefjaeraS,13/04/2026,10:05:00,,,63.667,9.566,add20a52,225,South,Scrubland
+Norway,20250116_NO_19_889bef22,Trondelag_2,Leinora,16/01/2025,12:27:00,21/12/2025,17:00:00,63.341,10.246,889bef22,205,South,Scrubland
+Norway,20260413_NO_56_39V2,Trondelag_2,Litlvatnet,13/04/2026,14:05:00,,,63.614,9.663,39V2,210,East,Forest
+Norway,20250123_NO_23_8ac55f2f,Trondelag_2,Litlvatnet,23/01/2025,17:30:00,21/12/2025,14:00:00,63.614,9.663,8ac55f2f,210,East,Forest
+Norway,20240424_NO_2_212924f2,Trondelag_3,Fossvatna,24/04/2024,10:30:00,10/3/2025,16:30:00,63.346,11.741,212924f2,,,Wetland
+Norway,20250310_NO_2_5c75764d,Trondelag_3,Fossvatna,10/3/2025,10:30:00,,,63.346,11.741,5c75764d,,,Wetland
+Norway,20240515_NO_3_2efa67ae,Trondelag_4,Roroes,15/05/2024,12:57:00,,,62.586,11.318,2efa67ae,,,Forest
+Norway,20240526_NO_11_6e4b733f,Utsira,Austre Plantning,26/05/2024,14:40:00,23/03/2025,13:00:00,59.311,4.904,6e4b733f,215,South-West,Coastal
+Norway,20250323_NO_11_3b0c3815,Utsira,Austre Plantning,23/03/2025,14:00:00,19/01/2026,12:33:00,59.311,4.904,3b0c3815,215,South-West,Coastal
+Norway,20250323_NO_35_c27ff1cf,Utsira,Gjenvinningstasjon,23/03/2025,13:10:00,19/01/2026,12:25:00,59.308,4.906,c27ff1cf,135,South,Coastal
+Norway,20240526_NO_13_cc849698,Utsira,Herberg,26/05/2024,17:15:00,23/03/2025,8:00:00,59.309,4.881,cc849698,,,Forest
+Norway,20250323_NO_13_e848f182,Utsira,Herberg,23/03/2025,8:25:00,19/01/2026,13:50:00,59.309,4.881,e848f182,254,East,Forest
+Norway,20240526_NO_10_a1d0792e,Utsira,Sjoarskogen,26/05/2024,13:20:00,23/03/2025,10:00:00,59.31,4.893,a1d0792e,,,Forest
+Norway,20250323_NO_10_93be5da2,Utsira,Sjoarskogen,23/03/2025,10:50:00,19/01/2026,12:50:00,59.309,4.894,93be5da2,190,West,Forest
+Norway,20240526_NO_12_d642707c,Utsira,Svehojen,26/05/2024,15:45:00,19/01/2026,13:15:00,59.303,4.9,d642707c,240,South-West,Forest
+Norway,20250507_NO_46_eb07ec0c,Varanger,Jakobselv river,7/5/2025,10:40:00,,,70.121,29.328,eb07ec0c,240,South-West,Scrubland
+Norway,20250507_NO_45_826cbf6b,Varanger,Jakobselv skispor,7/5/2025,9:25:00,,,70.132,29.338,826cbf6b,190,North,Scrubland
+Norway,20250507_NO_47_4c5b600e,Varanger,Varangerbotn naturreservat,7/5/2025,12:45:00,,,70.17,28.576,4c5b600e,200,North-East,Scrubland
+Norway,20250507_NO_48_bc777b7b,Varanger,Varangerbotn river,7/5/2025,13:45:00,,,70.153,28.56,bc777b7b,150,South,Scrubland
+Norway,20250507_NO_49_77d75946,Varanger_alone,Neiden,7/5/2025,15:55:00,,,69.708,29.523,77d75946,195,South-West,Scrubland
+Norway,20250514_NO_15_e0269ed6,Vega,Holandsosen,14/05/2025,10:54:00,20/12/2025,0:00:00,65.702,11.899,e0269ed6,150,North-East,Wetland
+Norway,20250514_NO_16_c7226535,Vega,Horn,14/05/2025,17:08:00,8/1/2026,0:00:00,65.574,12.29,c7226535,400,South-West,Forest
+Norway,20250513_NO_14_b6b6bc4b,Vega,Igeroya,13/05/2025,18:13:00,7/1/2026,0:00:00,65.678,12.078,b6b6bc4b,320,South,Forest
+Norway,20250514_NO_18_35ae2bd7,Vega,Kjellarhaugen,14/05/2025,12:08:00,20/12/2025,0:00:00,65.695,11.951,35ae2bd7,320,South,Forest
+Norway,20250514_NO_17_82b4e1aa,Vega,Ylvingen,14/05/2025,14:08:00,9/1/2026,0:00:00,65.632,12.159,82b4e1aa,350,South-West,Forest
+France,20250310_FR_1_688a86aa,Vieux Salins,Vieux Salins Center,10/3/2025,8:45:00,,,43.123,6.208,688a86aa,100,South,Salins
+France,20250310_FR_2_6b3c38e6,Vieux Salins,Vieux Salins East,10/3/2025,9:30:00,,,43.116,6.229,6b3c38e6,100,South,Salins
+France,20250310_FR_3_c1405178,Vieux Salins,Vieux Salins West,10/3/2025,10:20:00,,,43.12,6.195,c1405178,100,South,Salins
