@@ -27,14 +27,11 @@ This work is part of the [TABMON](https://tabmon-eu.nina.no/) project.
 
 ## Overview
 
-This repository reproduces the analyses of the paper, which quantifies how **spatial** (number of recorders / sites) and **temporal** (number of survey days per week, month or year) sampling effort affect two bird indicators estimated from passive acoustic monitoring (PAM) data:
+This repository reproduces the analyses of the paper, which quantifies how **spatial** (number of recorders) and **temporal** (frequency and duration of the recordings) sampling effort affect two families of indicators estimated from bird passive acoustic monitoring (PAM) data:
 
-- **Species phenology** — seasonal occurrence trajectories for ten passerine species, derived from daily detection series;
-- **Species richness** — the number of species detected per site at yearly, monthly, weekly and daily aggregation levels.
+- **Species phenology** — periods of detected presence and date of peak vocal activity for ten migratory passerine species
+- **Species richness** — the number of species detected per site at yearly, monthly, weekly and daily resolution.
 
-Both indicators are computed under different confidence thresholds applied to the automatic scores of the bird detection/recognition model, and are compared against the thresholds obtained from **site- and species-specific calibration (SSCT)** and a **universal calibration**.
-
-The analyses are based on the TABMON PAM dataset (acoustic recordings and automatic detections) and on annotated validation data used for calibration.
 
 ### Workflow
 
@@ -92,7 +89,7 @@ Run the scripts in the order of the sections below: each step consumes the outpu
 
 ## Getting started
 
-You need **Conda** (or Miniforge/Mamba), **Python 3.13.2** and **R ≥ 4.x** with the packages required by the statistical scripts.
+You need **Conda** (or Miniforge/Mamba), **Python 3.13.2**  with the packages required by the statistical scripts.
 
 ```bash
 # 1. clone the repository
@@ -108,8 +105,6 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-> **Note:** the R scripts use relative paths to read the intermediate files produced by the Python
-> steps, so they must be run from the **repository root**.
 
 ---
 
@@ -122,7 +117,7 @@ Download and unpack the three components into the locations given below:
 | File | Destination | Contents |
 |---|---|---|
 | [`Deployment_metadata.ZIP`](https://zenodo.org/records/21103360/files/Deployment_metadata.ZIP?download=1) | repository root | recorder deployment metadata (sites, dates, coordinates) |
-| [`tabmon_detections.zip`](https://zenodo.org/records/21103360/files/tabmon_detections.zip?download=1) | `tabmon_data/` | automatic detections per audio file |
+| [`tabmon_detections.zip`](https://zenodo.org/records/21103360/files/tabmon_detections.zip?download=1) | `tabmon_data/` | automatic predictions per audio file |
 | [`files_index.parquet`](https://zenodo.org/records/21103360/files/files_index.parquet?download=1) | `tabmon_data/` | index of the analysed audio recordings |
 
 ```bash
@@ -143,7 +138,7 @@ Filtering and reshaping of the raw detections into the analysis tables:
 
 ```bash
 python prepare_dataset_richness.py    # detection tables aggregated for species richness
-python prepare_dataset_phenology.py   # daily detection series for the 10 passerine species
+python prepare_dataset_phenology.py   # detection series for the 10 passerine species
 ```
 
 ---
@@ -152,13 +147,13 @@ python prepare_dataset_phenology.py   # daily detection series for the 10 passer
 
 **SSCT = site- and species-specific confidence threshold** — the score cut-off above which a detection is considered reliable.
 
-Site- and species-specific thresholds for the **phenology** analysis of the ten passerine species are computed from the annotated validation data in:
+Site- and species-specific thresholds for the **phenology** analysis of the ten passerine species are computed from the annotated validation data with:
 
 ```
 model_calibration_phenology.ipynb
 ```
 
-The **universal calibration** used for **richness** estimation is computed from the multi-species annotated data in:
+The **universal calibration** used for **richness** estimation is computed from the multi-species annotated data with:
 
 ```
 model_calibration_richness.ipynb
@@ -168,7 +163,7 @@ model_calibration_richness.ipynb
 
 ## Phenology analysis
 
-Daily, weekly and peak-of-season phenology metrics and figures, for the ten passerine species:
+Daily and weekly presence, and peak vocal activity metrics and figures, for the ten passerine species:
 
 ```
 phenology_daily.ipynb
@@ -180,7 +175,7 @@ phenology_peak.ipynb
 
 ## Species richness analysis
 
-Species richness estimated at decreasing temporal grain, with the corresponding figures:
+Species richness estimated at decreasing temporal resolution, with the corresponding figures:
 
 ```
 richness_yearly.ipynb
@@ -193,8 +188,6 @@ richness_daily.ipynb
 
 ## Statistical analysis (R) and GLMMs
 
-Sampling-effort curves (sub-sampling of sites and of recording days) and generalised linear mixed models, run in R from the repository root:
-
 ```bash
 Rscript statistics/stats_richess_yearly.R      # yearly species richness
 Rscript statistics/stats_phenology_daily.R     # daily phenology indicator
@@ -202,11 +195,6 @@ Rscript statistics/stats_phenology_daily.R     # daily phenology indicator
 
 ---
 
-## Notes and known issues
-
-- [ ] **Re-check the SSCT calculation** — in particular the treatment of low-confidence annotations and the data transformation applied to the scores before threshold selection. The reported results should be verified once this is done.
-- `statistics/stats_richess_yearly.R` contains a typo in its name ("richess"); it is referenced here as-is to match the file in the repository. Rename it (and all references to it) if you prefer.
-- The Conda environment name (`revcor`) is inherited from an earlier project template; consider renaming it to something project-specific.
 
 ## Citation
 
