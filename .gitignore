@@ -5,7 +5,7 @@
 *.png
 *.parquet
 
-
+tabmon_data
 tabmon_data/*
 Deployment_metadata/*
 
