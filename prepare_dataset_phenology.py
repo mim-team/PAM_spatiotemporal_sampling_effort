@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Filter the tabmon prediction dataset from the Zenodo repository for the analaysis on species phenology.
-Select the 10 common asserine species from the selected sites, detections with confidence >0.01 (See "Species-specific calibration")
+Select the 10 common passerine species from the selected sites, detections with confidence >0.01 (See "Species-specific calibration")
 
 
 Usage:
