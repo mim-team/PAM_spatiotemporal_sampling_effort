@@ -6,6 +6,9 @@ Scripts and data supporting the paper **"Impact of spatial and temporal sampling
 
 This work is part of the [TABMON](https://tabmon-eu.nina.no/) project.
 
+
+[Figure_1.pdf](https://github.com/user-attachments/files/36384945/Figure_1.pdf)
+
 ---
 
 ## Table of contents
